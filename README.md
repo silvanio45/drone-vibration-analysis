@@ -7,7 +7,7 @@ Análise de sinais reais de aceleração de drones nos domínios do tempo e da f
 ## Integrantes
 
 - Silvanio da Silva Assunção
-- [Nome 2]
+- Jaubert Gualberto
 - [Nome 3]
 
 ## Objetivo
