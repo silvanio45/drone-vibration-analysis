@@ -75,7 +75,12 @@ drone-vibration-analysis/
 │       └── features_tempo.csv  # características temporais por janela
 ├── notebooks/                # análises com texto explicativo
 ├── src/
-│   └── io_utils.py           # leitura, metadados, rótulo, id e funções auxiliares
+│   ├── io_utils.py           # leitura, metadados, rótulo, id e funções auxiliares
+│   ├── ml_pipeline.py        # tabela, divisões, métricas e gráficos da classificação
+│   ├── cnn.py                # CNN 1D sobre a forma de onda e o espectro
+│   ├── anomalias.py          # detectores treinados só com saudáveis e limiares
+│   ├── harmonicos.py         # fundamental pela soma dos harmônicos e relações entre picos
+│   └── generalizacao.py      # tensão da bateria e IMU, compensação por Ridge, few-shot, unilateral, bootstrap
 ├── results/
 │   ├── figures/              # gráficos gerados
 │   └── tables/               # tabelas geradas (CSV)
@@ -112,6 +117,8 @@ pip install -r requirements.txt
 
 Para usar o ambiente nos notebooks do VS Code, selecione o kernel `.venv` em **Select Kernel**.
 
+O notebook 8 (CNN) usa PyTorch. O `pip install -r requirements.txt` instala a versão padrão. Para treinar na GPU NVIDIA, instale a versão com CUDA indicada em [pytorch.org](https://pytorch.org/get-started/locally/), por exemplo `pip install torch --index-url https://download.pytorch.org/whl/cu130`. No Colab, o torch já vem instalado.
+
 ### Google Colab
 
 Na primeira célula do notebook:
@@ -134,7 +141,12 @@ Depois, coloque o dataset em `data/raw/DADOS/` (por upload ou Google Drive). Nos
 | `4_resolucao_e_aliasing.ipynb` | Efeito do tamanho do trecho e da amostragem | 3.3 (6–7) | 1ª |
 | `5_comparacao_dominios.ipynb` | Comparação entre os domínios do tempo e da frequência | 3.4 | 1ª |
 | `6_investigacao_picos_sp.ipynb` | Pergunta adicional: como a velocidade (`SP`) modifica os picos espectrais | 3.6 | 1ª |
-| `7_classificacao.ipynb` (a fazer) | Modelos A (tempo), B (frequência) e C (combinado) | 3.5 | 2ª |
+| `7_classificacao.ipynb` | Tabela de características, divisão por registro, Random Forest e MLP (modelos A, B e C) | 3.5 | 2ª |
+| `8_cnn_sinais.ipynb` | CNN 1D sobre a forma de onda e o espectro (modelos A, B e C), curvas de treino e comparação dos três experimentos | 3.5 | 2ª |
+| `9_deteccao_anomalias.ipynb` | One-Class SVM (`f_base` + `SP`) e Isolation Forest (espectrais + `SP`) treinados só com saudáveis, em três cenários de sessão | 3.5 (complemento) | 2ª |
+| `10_validacao_entre_meses.ipynb` | Modelos supervisionados entre meses, CNN com espectro normalizado, seleção do `f_base` só com o treino e comparação geral | 3.5 (complemento) | 2ª |
+| `11_investigacoes_ocsvm.ipynb` | RF só com `SP`, One-Class SVM por `SP`, fundamental pela soma dos harmônicos (correção dos saltos do `f_base`), relações entre picos e análise dos limiares | 3.5 (complemento) | 2ª |
+| `12_generalizacao.ipynb` | Tensão da bateria e `C` × `f0` (compensação por Ridge), adaptação few-shot entre sessões, detecção unilateral, *data augmentation*, IMU e compatibilidade com o DronePropA | 3.5 (complemento) | 2ª |
 
 Execute em ordem. Cada notebook deve rodar do início ao fim (*Restart and Run All*). O notebook 1 gera `registros.csv`, `registros_selecionados.csv` e `janelas.csv`, que os seguintes leem.
 
@@ -165,11 +177,29 @@ O maior pico de 30 a 200 Hz (`f1`) salta entre um pico e o seu dobro em SP1 e SP
 ## Classificação
 
 - Tarefa: binária, hélice saudável × defeituosa. Classe positiva: defeituosa (`y = 1`).
-- Algoritmo: [ ] — hiperparâmetros: [ ].
-- Divisão treino/teste: por registro de origem (`id`), sem janelas do mesmo registro nos dois conjuntos. [Descrever a divisão.]
-- Padronização ajustada apenas no treino.
-- Modelos: (A) temporais, (B) espectrais, (C) combinados, com o mesmo algoritmo e o mesmo protocolo.
-- Desbalanceamento: cerca de 20% das janelas são saudáveis, então precisão, recall e F1 importam mais que a acurácia.
+- Tabela por janela (3.5.1): `data/processed/features_ml.csv` (características temporais e espectrais, `f_base`, `rotulo`/`y`, `id`, `mes` e `fold`).
+- Divisão treino/teste: validação cruzada em 5 folds **por registro** (`StratifiedKFold` sobre os 99 registros, estratificado por condição e `SP`, semente 0). Cada janela é prevista uma vez, por um modelo que não viu nenhuma janela do seu registro. Os três experimentos usam os mesmos folds.
+- Modelos: (A) temporais, (B) espectrais, (C) combinados, com o mesmo algoritmo e o mesmo protocolo. O `SP` entra nos três (one-hot), e a `media` fica de fora por acompanhar a data de gravação.
+  - Características: A = `rms`, `crista`; B = `f_base`, `mag_pico`, 4 potências em banda, `centroide`, `entropia`; intensidades em log10.
+  - CNN: A = forma de onda da janela, B = log10 do espectro de magnitude, C = os dois ramos.
+- Algoritmos (`src/ml_pipeline.py` e `src/cnn.py`):
+  1. Random Forest: 500 árvores, `max_features="sqrt"`, `min_samples_leaf=5`.
+  2. MLP: camadas de 32 e 16 neurônios (ReLU), `alpha=0.01`, Adam, até 1000 épocas, `StandardScaler` no `Pipeline`.
+  3. CNN 1D: ramo do tempo no estilo M5 e ramo do espectro com 3 blocos convolucionais; AdamW, 30 épocas fixas, lotes de 32.
+- Padronização ajustada apenas no treino de cada fold.
+- Desbalanceamento: cerca de 20% das janelas são saudáveis. Os pesos de treino são n / (2·n_classe), e, além das métricas exigidas, são reportados o recall da classe saudável e a acurácia balanceada.
+- Verificação da data: recall dos saudáveis separado por mês de gravação e acurácia balanceada só com registros de setembro.
+- Generalização entre sessões (notebooks 9 e 10): os 81 defeituosos são de setembro, e 12 dos 18 saudáveis são de novembro. Além da validação cruzada (`cv`), cada modelo é avaliado com saudáveis de treino de um mês e de teste do outro (`nov_set` e `set_nov`), com os defeituosos divididos pelos mesmos folds.
+- Detectores de anomalia (`src/anomalias.py`): treinados só com saudáveis, com normalização robusta por `SP` (z limitado a ±10) e limiar calibrado deixando um registro saudável de fora (alvo de 10% de falso alarme).
+- Fundamental harmônica (`src/harmonicos.py`, notebook 11): `f0` é o máximo da soma de 6 harmônicos (±1 Hz) numa faixa de ±20% em torno da mediana do `f_base` dos saudáveis de treino do mesmo `SP`. Elimina os saltos do `f_base` para o dobro, a metade ou 1,5× da fundamental.
+- **Confusão com a bateria (notebook 12).** A `f0` é proporcional à tensão da bateria (`BatteryVolt`), e os defeituosos foram gravados com a bateria menos carregada: a tensão em repouso, com o motor parado, separa as condições com AUC de 0,95 a 0,96 por `SP`. Compensando a tensão (Ridge treinado só com saudáveis, resíduo out-of-fold por registro), o detector de `f0` cai ao acaso (acurácia balanceada de 0,52, AUROC de 0,50). Os resultados de detecção baseados em `f_base`/`f0` (notebooks 6 a 11) devem ser lidos como confundidos com a carga da bateria. Tensão e IMU por registro: `results/tables/condicoes_registros.csv`.
+- Tabelas: `results/tables/metricas_modelos.csv` (os nove modelos, `cv`), `metricas_anomalias.csv`, `metricas_entre_meses.csv` (todos os modelos nos três cenários), `metricas_investigacoes.csv` e `metricas_limiares.csv` (notebook 11), `metricas_generalizacao.csv`, `metricas_few_shot.csv`, `bootstrap_registros_generalizacao.csv` e `condicoes_registros.csv` (notebook 12), `matrizes_confusao_*.csv` e `metricas_sementes_*.csv`.
+- Figuras: `matriz_confusao_*.png`, `comparacao_modelos.png`, `comparacao_entre_meses.png`, `importancia_rf.png`, `curvas_mlp.png`, `curvas_cnn.png`, `curvas_cnn_entre_meses.png`, `roc_pr_*.png`, `escores_registro_ocsvm.png`, `f0_harmonico_saltos.png`, `limiares_ocsvm.png`, `comparacao_investigacoes.png`, `tensao_f0_registros.png`, `residuos_compensacao.png`, `few_shot.png` e `comparacao_generalizacao.png`.
+- Dados do treino (`results/treino/`):
+  - probabilidades e escores de teste por janela (`proba_*.csv`, `escores_*.csv`), escores de validação para recalcular limiares (`validacao_investigacoes.csv`) e `f0` e relações por janela (`f0_harmonico.csv`); resíduos da compensação, inclinações do Ridge e configurações do notebook 12 (`residuos_generalizacao.csv`, `inclinacoes_ridge.csv`, `configuracoes_generalizacao.json`);
+  - históricos por época da CNN (`historico_cnn*.csv`) e curvas de perda da MLP (`curvas_perda_mlp.csv`);
+  - métricas por fold, `SP` e mês e previsões por registro;
+  - calibração dos limiares, atributos escolhidos só com o treino e hiperparâmetros (`hiperparametros_*.json`).
 
 ## Resultados
 

@@ -1,0 +1,7 @@
+modelo,saud_prev_saud,saud_prev_def,def_prev_saud,def_prev_def
+Random Forest A,190,290,420,1470
+Random Forest B,179,301,168,1722
+Random Forest C,181,299,170,1720
+MLP A,240,240,533,1357
+MLP B,166,314,207,1683
+MLP C,221,259,186,1704

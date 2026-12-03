@@ -1,0 +1,63 @@
+{
+ "ridge": {
+  "alpha": 1.0,
+  "padronizacao": true,
+  "alvo": "log(f0)",
+  "configs": {
+   "SP": [
+    "SP"
+   ],
+   "SP + tens\u00e3o": [
+    "SP",
+    "tensao"
+   ],
+   "SP + C": [
+    "SP",
+    "C"
+   ],
+   "SP + C + tens\u00e3o": [
+    "SP",
+    "C",
+    "tensao"
+   ]
+  },
+  "exploratorias": {
+   "SP + tens\u00e3o (inclina\u00e7\u00e3o 1)": [
+    "SP",
+    "tensao_fixa"
+   ],
+   "SP + C + tens\u00e3o (inclina\u00e7\u00e3o 1)": [
+    "SP",
+    "C",
+    "tensao_fixa"
+   ]
+  },
+  "C2": "sem estimativa nas configura\u00e7\u00f5es com C",
+  "residuo": "f0 / f0_esperada - 1, out-of-fold por registro nos saud\u00e1veis de ajuste"
+ },
+ "tensao": "mediana de BatteryVolt no segmento estacion\u00e1rio do IMU (2 s de margem), uma por registro",
+ "detector": "One-Class SVM (notebook 9), z robusto por SP limitado a 10, SP one-hot",
+ "limiar": {
+  "alvo_falso_alarme": 0.1,
+  "calibracao": "deixa um registro saud\u00e1vel de fora"
+ },
+ "few_shot": "deslocamento = mediana(calibra\u00e7\u00e3o) - mediana(origem, out-of-fold); calibra\u00e7\u00e3o sai do teste",
+ "unilateral": [
+  "OCSVM com res\u00edduo truncado na mediana nas janelas pontuadas",
+  "z robusto por SP unilateral"
+ ],
+ "aumento": {
+  "tipos": [
+   "ruido",
+   "amplitude",
+   "fase"
+  ],
+  "snr_db": 20,
+  "ganho": [
+   0.8,
+   1.25
+  ],
+  "fase": "sorteada, magnitudes mantidas"
+ },
+ "imu": "log10 do RMS por eixo no segmento estacion\u00e1rio, por registro"
+}

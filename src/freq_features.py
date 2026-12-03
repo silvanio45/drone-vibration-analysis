@@ -93,3 +93,26 @@ def feat_espectrais(f, mag, bandas=BANDAS, fmin=FMIN):
     # perto de 0: energia concentrada em poucos picos, perto de 1: espalhada como ruído
     saida["entropia"] = h / np.log2(len(fu))
     return saida
+
+
+def pico_de_base(F, M, limiar=0.3, fmin=30, fmax=200, tolerancia=2.0):
+    """Pico de base f_base por janela (mesma definição do notebook 6).
+
+    F : eixo de frequências (Hz); M : magnitudes (n_janelas, len(F)).
+    f1 é o maior pico de fmin a fmax. Se houver um pico em f1/2 +- tolerancia com
+    pelo menos `limiar` da magnitude de f1, f_base é esse pico; senão, f_base = f1.
+    Retorna (f1, f_base), um valor por janela.
+    """
+    faixa = np.where((F >= fmin) & (F <= fmax))[0]
+    i1 = faixa[M[:, faixa].argmax(axis=1)]
+    f1 = F[i1]
+    m1 = M[np.arange(len(M)), i1]
+
+    f_base = f1.copy()
+    for k in range(len(M)):
+        perto = np.where(np.abs(F - f1[k] / 2) <= tolerancia)[0]
+        if len(perto):
+            j = perto[M[k, perto].argmax()]
+            if M[k, j] >= limiar * m1[k]:
+                f_base[k] = F[j]
+    return f1, f_base

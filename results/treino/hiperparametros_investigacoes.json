@@ -1,0 +1,40 @@
+{
+ "ocsvm": {
+  "kernel": "rbf",
+  "gamma": "scale",
+  "nu": 0.05
+ },
+ "limite_z": 10.0,
+ "rf": {
+  "n_estimators": 500,
+  "max_features": "sqrt",
+  "min_samples_leaf": 5,
+  "random_state": 0,
+  "pesos": "n / (2 n_classe)"
+ },
+ "f0_harmonico": {
+  "harmonicos": 6,
+  "tolerancia_hz": 1.0,
+  "margem": 0.2,
+  "grade_hz": [
+   30.0,
+   200.0,
+   0.05
+  ],
+  "faixa_espectro_hz": [
+   20,
+   1000
+  ],
+  "referencia": "mediana do f_base dos saud\u00e1veis de treino do mesmo SP"
+ },
+ "relacoes": [
+  "logp1",
+  "logp2",
+  "logp3",
+  "logp4",
+  "logp5",
+  "logp6",
+  "harmonicidade"
+ ],
+ "limiar": "quantil (1 - alvo) dos escores de valida\u00e7\u00e3o deixando um registro saud\u00e1vel de fora; global (por divis\u00e3o) ou por SP (por divis\u00e3o e SP)"
+}

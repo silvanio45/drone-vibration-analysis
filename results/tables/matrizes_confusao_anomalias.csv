@@ -1,0 +1,7 @@
+modelo,saud_prev_saud,saud_prev_def,def_prev_saud,def_prev_def
+One-Class SVM cv,464,16,747,1143
+Isolation Forest cv,446,34,1876,14
+One-Class SVM nov_set,120,0,1034,856
+Isolation Forest nov_set,120,0,1887,3
+One-Class SVM set_nov,322,38,1491,399
+Isolation Forest set_nov,360,0,1889,1

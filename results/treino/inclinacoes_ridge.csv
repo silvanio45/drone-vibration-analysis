@@ -1,0 +1,31 @@
+config,cenario,divisao,inclinacao
+SP + tensão,cv,0,0.7454578364783693
+SP + tensão,cv,1,0.7757218266184808
+SP + tensão,cv,2,0.7141254518614842
+SP + tensão,cv,3,0.7686565363703368
+SP + tensão,cv,4,0.7366519897806576
+SP + tensão,nov_set,0,0.7574707816877334
+SP + tensão,nov_set,1,0.7574707816877334
+SP + tensão,nov_set,2,0.7574707816877334
+SP + tensão,nov_set,3,0.7574707816877334
+SP + tensão,nov_set,4,0.7574707816877334
+SP + tensão,set_nov,0,0.8020128262077378
+SP + tensão,set_nov,1,0.8020128262077378
+SP + tensão,set_nov,2,0.8020128262077378
+SP + tensão,set_nov,3,0.8020128262077378
+SP + tensão,set_nov,4,0.8020128262077378
+SP + C + tensão,cv,0,0.7091629616166999
+SP + C + tensão,cv,1,0.8567721994818522
+SP + C + tensão,cv,2,0.8623507371072174
+SP + C + tensão,cv,3,0.8853374879685973
+SP + C + tensão,cv,4,0.8133509011618206
+SP + C + tensão,nov_set,0,0.8774692679665254
+SP + C + tensão,nov_set,1,0.8774692679665254
+SP + C + tensão,nov_set,2,0.8774692679665254
+SP + C + tensão,nov_set,3,0.8774692679665254
+SP + C + tensão,nov_set,4,0.8774692679665254
+SP + C + tensão,set_nov,0,0.22818885937506805
+SP + C + tensão,set_nov,1,0.22818885937506805
+SP + C + tensão,set_nov,2,0.22818885937506805
+SP + C + tensão,set_nov,3,0.22818885937506805
+SP + C + tensão,set_nov,4,0.22818885937506805
