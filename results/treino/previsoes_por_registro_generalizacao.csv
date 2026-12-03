@@ -1,0 +1,1036 @@
+arquivo,rotulo,F,SV,SP,C,mes,fold,janelas,frac_prevista_defeituosa,score_mediano,previsto,acerto,metodo,cenario
+F0_SV0_SP1_C1_R1.mat,saudavel,0,0,1,1,setembro,4,30,0.0,-0.8286469258306073,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP1_C1_R2.mat,saudavel,0,0,1,1,novembro,1,30,0.0,-1.0799151115591918,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP1_C1_R3.mat,saudavel,0,0,1,1,novembro,0,30,0.0,-0.9297144762789684,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP1_C3_R1.mat,saudavel,0,0,1,3,setembro,2,10,0.0,-0.7051817881716653,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP1_C3_R2.mat,saudavel,0,0,1,3,novembro,0,30,0.0,-1.0424481354273802,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP1_C3_R3.mat,saudavel,0,0,1,3,novembro,3,30,0.0,-0.728568255378593,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP2_C1_R1.mat,saudavel,0,0,2,1,setembro,1,30,0.0,-0.9814836204899988,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP2_C1_R2.mat,saudavel,0,0,2,1,novembro,2,30,0.0,-1.0937863125634837,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP2_C1_R3.mat,saudavel,0,0,2,1,novembro,3,30,0.0,-0.9491641461223219,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP2_C3_R1.mat,saudavel,0,0,2,3,setembro,0,10,0.0,-0.5641107032296735,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP2_C3_R2.mat,saudavel,0,0,2,3,novembro,1,30,0.0,-1.0746644120962525,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP2_C3_R3.mat,saudavel,0,0,2,3,novembro,4,30,0.0,-0.9604026023629655,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP3_C1_R1.mat,saudavel,0,0,3,1,setembro,2,30,0.0,-0.8574625831543181,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP3_C1_R2.mat,saudavel,0,0,3,1,novembro,4,30,0.0,-0.9709495328311157,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP3_C1_R3.mat,saudavel,0,0,3,1,novembro,1,30,0.0,-1.0048043826103847,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP3_C3_R1.mat,saudavel,0,0,3,3,setembro,2,10,0.0,-0.8325775005630724,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP3_C3_R2.mat,saudavel,0,0,3,3,novembro,3,30,0.0,-0.3545764927455628,saudavel,True,OCSVM resíduo SP,cv
+F0_SV0_SP3_C3_R3.mat,saudavel,0,0,3,3,novembro,0,30,0.0,-0.6224404428092098,saudavel,True,OCSVM resíduo SP,cv
+F1_SV1_SP1_C1.mat,defeituoso,1,1,1,1,setembro,4,30,1.0,3.429745595984684,defeituoso,True,OCSVM resíduo SP,cv
+F1_SV1_SP1_C2.mat,defeituoso,1,1,1,2,setembro,4,30,0.0,-0.9430045650664254,saudavel,False,OCSVM resíduo SP,cv
+F1_SV1_SP1_C3.mat,defeituoso,1,1,1,3,setembro,4,10,0.0,-0.914499977348997,saudavel,False,OCSVM resíduo SP,cv
+F1_SV1_SP2_C1.mat,defeituoso,1,1,2,1,setembro,3,30,1.0,1.2777008857015555,defeituoso,True,OCSVM resíduo SP,cv
+F1_SV1_SP2_C2.mat,defeituoso,1,1,2,2,setembro,1,30,0.0,-1.0275919302651215,saudavel,False,OCSVM resíduo SP,cv
+F1_SV1_SP2_C3.mat,defeituoso,1,1,2,3,setembro,3,10,0.0,-0.7608246060683177,saudavel,False,OCSVM resíduo SP,cv
+F1_SV1_SP3_C1.mat,defeituoso,1,1,3,1,setembro,1,30,0.23333333333333334,-0.3487920336078405,saudavel,False,OCSVM resíduo SP,cv
+F1_SV1_SP3_C2.mat,defeituoso,1,1,3,2,setembro,3,30,0.0,-0.5583715615690763,saudavel,False,OCSVM resíduo SP,cv
+F1_SV1_SP3_C3.mat,defeituoso,1,1,3,3,setembro,1,10,0.0,-0.9821673344964985,saudavel,False,OCSVM resíduo SP,cv
+F1_SV2_SP1_C1.mat,defeituoso,1,2,1,1,setembro,0,30,1.0,3.7028378384469187,defeituoso,True,OCSVM resíduo SP,cv
+F1_SV2_SP1_C2.mat,defeituoso,1,2,1,2,setembro,2,30,0.0,-0.9189062901308143,saudavel,False,OCSVM resíduo SP,cv
+F1_SV2_SP1_C3.mat,defeituoso,1,2,1,3,setembro,4,10,0.0,-0.8681686523198686,saudavel,False,OCSVM resíduo SP,cv
+F1_SV2_SP2_C1.mat,defeituoso,1,2,2,1,setembro,4,30,1.0,3.4061248870483847,defeituoso,True,OCSVM resíduo SP,cv
+F1_SV2_SP2_C2.mat,defeituoso,1,2,2,2,setembro,2,30,0.36666666666666664,-0.3377781577546455,saudavel,False,OCSVM resíduo SP,cv
+F1_SV2_SP2_C3.mat,defeituoso,1,2,2,3,setembro,2,10,0.0,-1.1405866238088782,saudavel,False,OCSVM resíduo SP,cv
+F1_SV2_SP3_C1.mat,defeituoso,1,2,3,1,setembro,0,30,1.0,1.7944483309025385,defeituoso,True,OCSVM resíduo SP,cv
+F1_SV2_SP3_C2.mat,defeituoso,1,2,3,2,setembro,4,30,0.0,-0.7871381436014895,saudavel,False,OCSVM resíduo SP,cv
+F1_SV2_SP3_C3.mat,defeituoso,1,2,3,3,setembro,1,10,0.0,-0.9863660695443821,saudavel,False,OCSVM resíduo SP,cv
+F1_SV3_SP1_C1.mat,defeituoso,1,3,1,1,setembro,1,30,1.0,3.8031777861423226,defeituoso,True,OCSVM resíduo SP,cv
+F1_SV3_SP1_C2.mat,defeituoso,1,3,1,2,setembro,2,30,1.0,3.8263720689928453,defeituoso,True,OCSVM resíduo SP,cv
+F1_SV3_SP1_C3.mat,defeituoso,1,3,1,3,setembro,3,10,0.0,-0.6587409203838881,saudavel,False,OCSVM resíduo SP,cv
+F1_SV3_SP2_C1.mat,defeituoso,1,3,2,1,setembro,1,30,1.0,2.3604904846786328,defeituoso,True,OCSVM resíduo SP,cv
+F1_SV3_SP2_C2.mat,defeituoso,1,3,2,2,setembro,4,30,1.0,2.119293358617499,defeituoso,True,OCSVM resíduo SP,cv
+F1_SV3_SP2_C3.mat,defeituoso,1,3,2,3,setembro,2,10,0.0,-1.0113573449230762,saudavel,False,OCSVM resíduo SP,cv
+F1_SV3_SP3_C1.mat,defeituoso,1,3,3,1,setembro,0,30,1.0,2.878436103723138,defeituoso,True,OCSVM resíduo SP,cv
+F1_SV3_SP3_C2.mat,defeituoso,1,3,3,2,setembro,2,30,0.0,-0.5846599271440094,saudavel,False,OCSVM resíduo SP,cv
+F1_SV3_SP3_C3.mat,defeituoso,1,3,3,3,setembro,3,10,0.0,-0.5202351436942694,saudavel,False,OCSVM resíduo SP,cv
+F2_SV1_SP1_C1.mat,defeituoso,2,1,1,1,setembro,2,30,1.0,3.8963277447447826,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV1_SP1_C2.mat,defeituoso,2,1,1,2,setembro,0,30,1.0,3.702838213970478,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV1_SP1_C3.mat,defeituoso,2,1,1,3,setembro,3,10,0.0,-0.7459593384147429,saudavel,False,OCSVM resíduo SP,cv
+F2_SV1_SP2_C1.mat,defeituoso,2,1,2,1,setembro,3,30,1.0,4.1378272411404025,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV1_SP2_C2.mat,defeituoso,2,1,2,2,setembro,0,30,1.0,3.0681447138712996,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV1_SP2_C3.mat,defeituoso,2,1,2,3,setembro,2,10,0.0,-0.8486171189458238,saudavel,False,OCSVM resíduo SP,cv
+F2_SV1_SP3_C1.mat,defeituoso,2,1,3,1,setembro,1,30,1.0,3.346046329036843,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV1_SP3_C2.mat,defeituoso,2,1,3,2,setembro,4,30,1.0,2.416946858103029,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV1_SP3_C3.mat,defeituoso,2,1,3,3,setembro,4,10,0.0,-0.6637373453384696,saudavel,False,OCSVM resíduo SP,cv
+F2_SV2_SP1_C1.mat,defeituoso,2,2,1,1,setembro,0,30,1.0,3.702838404740223,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV2_SP1_C2.mat,defeituoso,2,2,1,2,setembro,0,30,1.0,3.702838404740223,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV2_SP1_C3.mat,defeituoso,2,2,1,3,setembro,0,10,0.2,-0.19848275947552674,saudavel,False,OCSVM resíduo SP,cv
+F2_SV2_SP2_C1.mat,defeituoso,2,2,2,1,setembro,1,30,1.0,3.411161748983929,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV2_SP2_C2.mat,defeituoso,2,2,2,2,setembro,1,30,1.0,2.755097885299435,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV2_SP2_C3.mat,defeituoso,2,2,2,3,setembro,2,10,0.0,-1.0698547174378303,saudavel,False,OCSVM resíduo SP,cv
+F2_SV2_SP3_C1.mat,defeituoso,2,2,3,1,setembro,3,30,1.0,4.313884115705617,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV2_SP3_C2.mat,defeituoso,2,2,3,2,setembro,3,30,1.0,4.173715075558347,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV2_SP3_C3.mat,defeituoso,2,2,3,3,setembro,2,10,0.0,-0.8268958834857378,saudavel,False,OCSVM resíduo SP,cv
+F2_SV3_SP1_C1.mat,defeituoso,2,3,1,1,setembro,3,30,1.0,4.337750939249397,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV3_SP1_C2.mat,defeituoso,2,3,1,2,setembro,3,30,1.0,4.337751739022501,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV3_SP1_C3.mat,defeituoso,2,3,1,3,setembro,4,10,0.2,-0.5240971161864154,saudavel,False,OCSVM resíduo SP,cv
+F2_SV3_SP2_C1.mat,defeituoso,2,3,2,1,setembro,0,30,1.0,3.493307800206858,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV3_SP2_C2.mat,defeituoso,2,3,2,2,setembro,0,30,1.0,3.6326116914737594,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV3_SP2_C3.mat,defeituoso,2,3,2,3,setembro,4,10,0.0,-0.8196009960735755,saudavel,False,OCSVM resíduo SP,cv
+F2_SV3_SP3_C1.mat,defeituoso,2,3,3,1,setembro,3,30,1.0,4.194073662626494,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV3_SP3_C2.mat,defeituoso,2,3,3,2,setembro,1,30,1.0,3.1331657885142707,defeituoso,True,OCSVM resíduo SP,cv
+F2_SV3_SP3_C3.mat,defeituoso,2,3,3,3,setembro,0,10,0.0,-0.4654442261329028,saudavel,False,OCSVM resíduo SP,cv
+F3_SV1_SP1_C1.mat,defeituoso,3,1,1,1,setembro,3,30,1.0,4.330010599877679,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV1_SP1_C2.mat,defeituoso,3,1,1,2,setembro,1,30,1.0,3.8032018672185615,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV1_SP1_C3.mat,defeituoso,3,1,1,3,setembro,1,10,0.7,0.3058946547454171,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV1_SP2_C1.mat,defeituoso,3,1,2,1,setembro,4,30,1.0,2.757204597695009,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV1_SP2_C2.mat,defeituoso,3,1,2,2,setembro,0,30,1.0,3.6658263248438563,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV1_SP2_C3.mat,defeituoso,3,1,2,3,setembro,3,10,0.0,-0.8136412774618833,saudavel,False,OCSVM resíduo SP,cv
+F3_SV1_SP3_C1.mat,defeituoso,3,1,3,1,setembro,4,30,0.43333333333333335,-0.1771806289100506,saudavel,False,OCSVM resíduo SP,cv
+F3_SV1_SP3_C2.mat,defeituoso,3,1,3,2,setembro,2,30,1.0,1.4508468191554291,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV1_SP3_C3.mat,defeituoso,3,1,3,3,setembro,2,10,0.0,-0.8061187950561512,saudavel,False,OCSVM resíduo SP,cv
+F3_SV2_SP1_C1.mat,defeituoso,3,2,1,1,setembro,2,30,1.0,3.8963277447447835,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV2_SP1_C2.mat,defeituoso,3,2,1,2,setembro,1,30,1.0,3.80320187680475,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV2_SP1_C3.mat,defeituoso,3,2,1,3,setembro,3,10,1.0,3.1878383251722937,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV2_SP2_C1.mat,defeituoso,3,2,2,1,setembro,1,30,0.0,-0.9823019259976826,saudavel,False,OCSVM resíduo SP,cv
+F3_SV2_SP2_C2.mat,defeituoso,3,2,2,2,setembro,0,30,1.0,3.69563956396575,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV2_SP2_C3.mat,defeituoso,3,2,2,3,setembro,4,10,0.0,-0.7730347214823827,saudavel,False,OCSVM resíduo SP,cv
+F3_SV2_SP3_C1.mat,defeituoso,3,2,3,1,setembro,0,30,0.0,-0.9002170708017498,saudavel,False,OCSVM resíduo SP,cv
+F3_SV2_SP3_C2.mat,defeituoso,3,2,3,2,setembro,4,30,1.0,3.9109629039054936,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV2_SP3_C3.mat,defeituoso,3,2,3,3,setembro,0,10,0.0,-0.7723886523238033,saudavel,False,OCSVM resíduo SP,cv
+F3_SV3_SP1_C1.mat,defeituoso,3,3,1,1,setembro,2,30,1.0,3.896320838075796,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV3_SP1_C2.mat,defeituoso,3,3,1,2,setembro,4,30,1.0,3.9719547424135198,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV3_SP1_C3.mat,defeituoso,3,3,1,3,setembro,1,10,1.0,2.8189350242136033,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV3_SP2_C1.mat,defeituoso,3,3,2,1,setembro,3,30,1.0,3.1806199926129617,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV3_SP2_C2.mat,defeituoso,3,3,2,2,setembro,1,30,1.0,3.786002563414118,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV3_SP2_C3.mat,defeituoso,3,3,2,3,setembro,0,10,0.0,-0.5517500175781911,saudavel,False,OCSVM resíduo SP,cv
+F3_SV3_SP3_C1.mat,defeituoso,3,3,3,1,setembro,3,30,1.0,3.5960684784050057,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV3_SP3_C2.mat,defeituoso,3,3,3,2,setembro,2,30,1.0,1.1949403032533916,defeituoso,True,OCSVM resíduo SP,cv
+F3_SV3_SP3_C3.mat,defeituoso,3,3,3,3,setembro,2,10,0.0,-0.8342442978101738,saudavel,False,OCSVM resíduo SP,cv
+F0_SV0_SP1_C1_R1.mat,saudavel,0,0,1,1,setembro,4,30,0.0,-1.0972723154025883,saudavel,True,OCSVM resíduo SP,nov_set
+F0_SV0_SP1_C3_R1.mat,saudavel,0,0,1,3,setembro,2,10,0.0,-0.8571784022706441,saudavel,True,OCSVM resíduo SP,nov_set
+F0_SV0_SP2_C1_R1.mat,saudavel,0,0,2,1,setembro,1,30,0.0,-1.17508616825411,saudavel,True,OCSVM resíduo SP,nov_set
+F0_SV0_SP2_C3_R1.mat,saudavel,0,0,2,3,setembro,0,10,0.0,-0.28830951502699587,saudavel,True,OCSVM resíduo SP,nov_set
+F0_SV0_SP3_C1_R1.mat,saudavel,0,0,3,1,setembro,2,30,0.0,-1.015117579043947,saudavel,True,OCSVM resíduo SP,nov_set
+F0_SV0_SP3_C3_R1.mat,saudavel,0,0,3,3,setembro,2,10,0.0,-1.0088006739787452,saudavel,True,OCSVM resíduo SP,nov_set
+F1_SV1_SP1_C1.mat,defeituoso,1,1,1,1,setembro,4,30,1.0,3.4338982839003376,defeituoso,True,OCSVM resíduo SP,nov_set
+F1_SV1_SP1_C2.mat,defeituoso,1,1,1,2,setembro,4,30,0.23333333333333334,-0.9399027472704442,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV1_SP1_C3.mat,defeituoso,1,1,1,3,setembro,4,10,0.0,-1.2383697336652073,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV1_SP2_C1.mat,defeituoso,1,1,2,1,setembro,3,30,1.0,2.5494340367562187,defeituoso,True,OCSVM resíduo SP,nov_set
+F1_SV1_SP2_C2.mat,defeituoso,1,1,2,2,setembro,1,30,0.0,-1.0925113384155902,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV1_SP2_C3.mat,defeituoso,1,1,2,3,setembro,3,10,0.0,-0.7314028666770676,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV1_SP3_C1.mat,defeituoso,1,1,3,1,setembro,1,30,0.0,-0.8871242539284951,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV1_SP3_C2.mat,defeituoso,1,1,3,2,setembro,3,30,0.0,-0.9988093032840828,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV1_SP3_C3.mat,defeituoso,1,1,3,3,setembro,1,10,0.0,-1.0088006739787452,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV2_SP1_C1.mat,defeituoso,1,2,1,1,setembro,0,30,1.0,3.4523773006215235,defeituoso,True,OCSVM resíduo SP,nov_set
+F1_SV2_SP1_C2.mat,defeituoso,1,2,1,2,setembro,2,30,0.0,-1.2200095277796978,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV2_SP1_C3.mat,defeituoso,1,2,1,3,setembro,4,10,0.0,-1.1876879391190172,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV2_SP2_C1.mat,defeituoso,1,2,2,1,setembro,4,30,1.0,3.3969825709127925,defeituoso,True,OCSVM resíduo SP,nov_set
+F1_SV2_SP2_C2.mat,defeituoso,1,2,2,2,setembro,2,30,0.0,-1.0270040169196046,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV2_SP2_C3.mat,defeituoso,1,2,2,3,setembro,2,10,0.0,-0.6914497581888495,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV2_SP3_C1.mat,defeituoso,1,2,3,1,setembro,0,30,0.0,-0.4762240785841414,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV2_SP3_C2.mat,defeituoso,1,2,3,2,setembro,4,30,0.0,-1.025377777728989,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV2_SP3_C3.mat,defeituoso,1,2,3,3,setembro,1,10,0.0,-1.0161727010976915,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV3_SP1_C1.mat,defeituoso,1,3,1,1,setembro,1,30,1.0,3.452377365128102,defeituoso,True,OCSVM resíduo SP,nov_set
+F1_SV3_SP1_C2.mat,defeituoso,1,3,1,2,setembro,2,30,1.0,3.440465419493836,defeituoso,True,OCSVM resíduo SP,nov_set
+F1_SV3_SP1_C3.mat,defeituoso,1,3,1,3,setembro,3,10,0.0,-1.0047405055039769,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV3_SP2_C1.mat,defeituoso,1,3,2,1,setembro,1,30,1.0,3.4507519160402302,defeituoso,True,OCSVM resíduo SP,nov_set
+F1_SV3_SP2_C2.mat,defeituoso,1,3,2,2,setembro,4,30,1.0,2.9157441979621783,defeituoso,True,OCSVM resíduo SP,nov_set
+F1_SV3_SP2_C3.mat,defeituoso,1,3,2,3,setembro,2,10,0.0,-1.1509342310823212,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV3_SP3_C1.mat,defeituoso,1,3,3,1,setembro,0,30,0.4,-0.020300931137442912,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV3_SP3_C2.mat,defeituoso,1,3,3,2,setembro,2,30,0.0,-0.8006542852020675,saudavel,False,OCSVM resíduo SP,nov_set
+F1_SV3_SP3_C3.mat,defeituoso,1,3,3,3,setembro,3,10,0.0,-1.1131130816970116,saudavel,False,OCSVM resíduo SP,nov_set
+F2_SV1_SP1_C1.mat,defeituoso,2,1,1,1,setembro,2,30,1.0,3.452377365128102,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV1_SP1_C2.mat,defeituoso,2,1,1,2,setembro,0,30,1.0,3.4523773476883606,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV1_SP1_C3.mat,defeituoso,2,1,1,3,setembro,3,10,0.0,-1.2066060576375435,saudavel,False,OCSVM resíduo SP,nov_set
+F2_SV1_SP2_C1.mat,defeituoso,2,1,2,1,setembro,3,30,1.0,3.4523523569020393,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV1_SP2_C2.mat,defeituoso,2,1,2,2,setembro,0,30,1.0,3.4443385303108003,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV1_SP2_C3.mat,defeituoso,2,1,2,3,setembro,2,10,0.0,-1.0128675941543204,saudavel,False,OCSVM resíduo SP,nov_set
+F2_SV1_SP3_C1.mat,defeituoso,2,1,3,1,setembro,1,30,1.0,0.9272008162636582,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV1_SP3_C2.mat,defeituoso,2,1,3,2,setembro,4,30,0.0,-0.21047610732968014,saudavel,False,OCSVM resíduo SP,nov_set
+F2_SV1_SP3_C3.mat,defeituoso,2,1,3,3,setembro,4,10,0.0,-1.0849655625698902,saudavel,False,OCSVM resíduo SP,nov_set
+F2_SV2_SP1_C1.mat,defeituoso,2,2,1,1,setembro,0,30,1.0,3.452377365128102,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV2_SP1_C2.mat,defeituoso,2,2,1,2,setembro,0,30,1.0,3.452377365128102,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV2_SP1_C3.mat,defeituoso,2,2,1,3,setembro,0,10,0.0,-0.7013746482253418,saudavel,False,OCSVM resíduo SP,nov_set
+F2_SV2_SP2_C1.mat,defeituoso,2,2,2,1,setembro,1,30,1.0,3.452375993250168,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV2_SP2_C2.mat,defeituoso,2,2,2,2,setembro,1,30,1.0,3.4521278481813953,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV2_SP2_C3.mat,defeituoso,2,2,2,3,setembro,2,10,0.0,-1.0748519823255696,saudavel,False,OCSVM resíduo SP,nov_set
+F2_SV2_SP3_C1.mat,defeituoso,2,2,3,1,setembro,3,30,1.0,0.98654188171201,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV2_SP3_C2.mat,defeituoso,2,2,3,2,setembro,3,30,0.9666666666666667,0.3748058518823778,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV2_SP3_C3.mat,defeituoso,2,2,3,3,setembro,2,10,0.0,-1.0569216433277049,saudavel,False,OCSVM resíduo SP,nov_set
+F2_SV3_SP1_C1.mat,defeituoso,2,3,1,1,setembro,3,30,1.0,3.452377365128102,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV3_SP1_C2.mat,defeituoso,2,3,1,2,setembro,3,30,1.0,3.452377365128102,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV3_SP1_C3.mat,defeituoso,2,3,1,3,setembro,4,10,0.3,-0.33887421497307346,saudavel,False,OCSVM resíduo SP,nov_set
+F2_SV3_SP2_C1.mat,defeituoso,2,3,2,1,setembro,0,30,1.0,3.452076330532533,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV3_SP2_C2.mat,defeituoso,2,3,2,2,setembro,0,30,1.0,3.452364187882582,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV3_SP2_C3.mat,defeituoso,2,3,2,3,setembro,4,10,0.0,-1.0611841581346728,saudavel,False,OCSVM resíduo SP,nov_set
+F2_SV3_SP3_C1.mat,defeituoso,2,3,3,1,setembro,3,30,1.0,0.42077056731239404,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV3_SP3_C2.mat,defeituoso,2,3,3,2,setembro,1,30,1.0,0.6662331746946917,defeituoso,True,OCSVM resíduo SP,nov_set
+F2_SV3_SP3_C3.mat,defeituoso,2,3,3,3,setembro,0,10,0.0,-1.0410534098635007,saudavel,False,OCSVM resíduo SP,nov_set
+F3_SV1_SP1_C1.mat,defeituoso,3,1,1,1,setembro,3,30,1.0,3.4523755020793874,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV1_SP1_C2.mat,defeituoso,3,1,1,2,setembro,1,30,1.0,3.452377365128102,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV1_SP1_C3.mat,defeituoso,3,1,1,3,setembro,1,10,0.9,1.9335467772590949,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV1_SP2_C1.mat,defeituoso,3,1,2,1,setembro,4,30,1.0,3.222480439937531,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV1_SP2_C2.mat,defeituoso,3,1,2,2,setembro,0,30,1.0,3.452375174196375,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV1_SP2_C3.mat,defeituoso,3,1,2,3,setembro,3,10,0.0,-1.206150180150574,saudavel,False,OCSVM resíduo SP,nov_set
+F3_SV1_SP3_C1.mat,defeituoso,3,1,3,1,setembro,4,30,0.0,-0.9575582462923813,saudavel,False,OCSVM resíduo SP,nov_set
+F3_SV1_SP3_C2.mat,defeituoso,3,1,3,2,setembro,2,30,1.0,1.0339227791398335,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV1_SP3_C3.mat,defeituoso,3,1,3,3,setembro,2,10,0.0,-1.0045339665604724,saudavel,False,OCSVM resíduo SP,nov_set
+F3_SV2_SP1_C1.mat,defeituoso,3,2,1,1,setembro,2,30,1.0,3.452377365128102,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV2_SP1_C2.mat,defeituoso,3,2,1,2,setembro,1,30,1.0,3.452377365128102,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV2_SP1_C3.mat,defeituoso,3,2,1,3,setembro,3,10,1.0,3.2746780234910475,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV2_SP2_C1.mat,defeituoso,3,2,2,1,setembro,1,30,0.0,-1.1866729793151873,saudavel,False,OCSVM resíduo SP,nov_set
+F3_SV2_SP2_C2.mat,defeituoso,3,2,2,2,setembro,0,30,1.0,3.45237734078169,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV2_SP2_C3.mat,defeituoso,3,2,2,3,setembro,4,10,0.0,-1.0518949387465137,saudavel,False,OCSVM resíduo SP,nov_set
+F3_SV2_SP3_C1.mat,defeituoso,3,2,3,1,setembro,0,30,0.0,-1.0323862923801288,saudavel,False,OCSVM resíduo SP,nov_set
+F3_SV2_SP3_C2.mat,defeituoso,3,2,3,2,setembro,4,30,1.0,1.7503213978540324,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV2_SP3_C3.mat,defeituoso,3,2,3,3,setembro,0,10,0.0,-0.9966377908143627,saudavel,False,OCSVM resíduo SP,nov_set
+F3_SV3_SP1_C1.mat,defeituoso,3,3,1,1,setembro,2,30,1.0,3.4523773118086387,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV3_SP1_C2.mat,defeituoso,3,3,1,2,setembro,4,30,1.0,3.452377365128102,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV3_SP1_C3.mat,defeituoso,3,3,1,3,setembro,1,10,1.0,3.4338982839003376,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV3_SP2_C1.mat,defeituoso,3,3,2,1,setembro,3,30,1.0,3.4301212901342444,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV3_SP2_C2.mat,defeituoso,3,3,2,2,setembro,1,30,1.0,3.4523773651269596,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV3_SP2_C3.mat,defeituoso,3,3,2,3,setembro,0,10,0.1,-0.35086215431649226,saudavel,False,OCSVM resíduo SP,nov_set
+F3_SV3_SP3_C1.mat,defeituoso,3,3,3,1,setembro,3,30,0.26666666666666666,-0.191185653532143,saudavel,False,OCSVM resíduo SP,nov_set
+F3_SV3_SP3_C2.mat,defeituoso,3,3,3,2,setembro,2,30,1.0,0.7965388105300453,defeituoso,True,OCSVM resíduo SP,nov_set
+F3_SV3_SP3_C3.mat,defeituoso,3,3,3,3,setembro,2,10,0.0,-1.0015406222735885,saudavel,False,OCSVM resíduo SP,nov_set
+F0_SV0_SP1_C1_R2.mat,saudavel,0,0,1,1,novembro,1,30,0.0,-2.2606712757826237,saudavel,True,OCSVM resíduo SP,set_nov
+F0_SV0_SP1_C1_R3.mat,saudavel,0,0,1,1,novembro,0,30,0.0,-2.2736031440713687,saudavel,True,OCSVM resíduo SP,set_nov
+F0_SV0_SP1_C3_R2.mat,saudavel,0,0,1,3,novembro,0,30,0.0,-2.339555004879737,saudavel,True,OCSVM resíduo SP,set_nov
+F0_SV0_SP1_C3_R3.mat,saudavel,0,0,1,3,novembro,3,30,0.0,-2.2599631897910806,saudavel,True,OCSVM resíduo SP,set_nov
+F0_SV0_SP2_C1_R2.mat,saudavel,0,0,2,1,novembro,2,30,0.0,-2.2850634015350986,saudavel,True,OCSVM resíduo SP,set_nov
+F0_SV0_SP2_C1_R3.mat,saudavel,0,0,2,1,novembro,3,30,0.0,-2.418268287568351,saudavel,True,OCSVM resíduo SP,set_nov
+F0_SV0_SP2_C3_R2.mat,saudavel,0,0,2,3,novembro,1,30,0.0,-2.305526555875062,saudavel,True,OCSVM resíduo SP,set_nov
+F0_SV0_SP2_C3_R3.mat,saudavel,0,0,2,3,novembro,4,30,0.0,-2.305526555875062,saudavel,True,OCSVM resíduo SP,set_nov
+F0_SV0_SP3_C1_R2.mat,saudavel,0,0,3,1,novembro,4,30,0.0,-2.154182605915043,saudavel,True,OCSVM resíduo SP,set_nov
+F0_SV0_SP3_C1_R3.mat,saudavel,0,0,3,1,novembro,1,30,0.0,-2.151062966883723,saudavel,True,OCSVM resíduo SP,set_nov
+F0_SV0_SP3_C3_R2.mat,saudavel,0,0,3,3,novembro,3,30,0.0,-2.4327878143496995,saudavel,True,OCSVM resíduo SP,set_nov
+F0_SV0_SP3_C3_R3.mat,saudavel,0,0,3,3,novembro,0,30,0.0,-2.4327878143496995,saudavel,True,OCSVM resíduo SP,set_nov
+F1_SV1_SP1_C1.mat,defeituoso,1,1,1,1,setembro,4,30,0.0,-1.5766637917905224,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV1_SP1_C2.mat,defeituoso,1,1,1,2,setembro,4,30,0.0,-2.29082821723902,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV1_SP1_C3.mat,defeituoso,1,1,1,3,setembro,4,10,0.0,-2.263922721824149,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV1_SP2_C1.mat,defeituoso,1,1,2,1,setembro,3,30,0.0,-1.776658924648238,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV1_SP2_C2.mat,defeituoso,1,1,2,2,setembro,1,30,0.0,-2.305526555875062,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV1_SP2_C3.mat,defeituoso,1,1,2,3,setembro,3,10,0.0,-2.305526555875062,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV1_SP3_C1.mat,defeituoso,1,1,3,1,setembro,1,30,0.0,-2.3694563678299967,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV1_SP3_C2.mat,defeituoso,1,1,3,2,setembro,3,30,0.0,-2.2230880325117925,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV1_SP3_C3.mat,defeituoso,1,1,3,3,setembro,1,10,0.0,-2.3052736637972604,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV2_SP1_C1.mat,defeituoso,1,2,1,1,setembro,0,30,0.0,-0.32444330072671546,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV2_SP1_C2.mat,defeituoso,1,2,1,2,setembro,2,30,0.0,-2.3780432790559995,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV2_SP1_C3.mat,defeituoso,1,2,1,3,setembro,4,10,0.0,-2.258585901315656,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV2_SP2_C1.mat,defeituoso,1,2,2,1,setembro,4,30,0.0,-0.18749666994859182,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV2_SP2_C2.mat,defeituoso,1,2,2,2,setembro,2,30,0.0,-2.199083016250548,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV2_SP2_C3.mat,defeituoso,1,2,2,3,setembro,2,10,0.0,-2.305526555875062,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV2_SP3_C1.mat,defeituoso,1,2,3,1,setembro,0,30,0.0,-2.381667467314308,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV2_SP3_C2.mat,defeituoso,1,2,3,2,setembro,4,30,0.0,-2.211827054363882,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV2_SP3_C3.mat,defeituoso,1,2,3,3,setembro,1,10,0.0,-2.3052736637972604,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV3_SP1_C1.mat,defeituoso,1,3,1,1,setembro,1,30,0.0,-0.030700661841171817,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV3_SP1_C2.mat,defeituoso,1,3,1,2,setembro,2,30,0.0,-1.5028570534938936,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV3_SP1_C3.mat,defeituoso,1,3,1,3,setembro,3,10,0.0,-2.2807170956998295,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV3_SP2_C1.mat,defeituoso,1,3,2,1,setembro,1,30,0.0,-0.029622669778643695,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV3_SP2_C2.mat,defeituoso,1,3,2,2,setembro,4,30,0.0,-1.3060028513640387,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV3_SP2_C3.mat,defeituoso,1,3,2,3,setembro,2,10,0.0,-2.305526555875062,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV3_SP3_C1.mat,defeituoso,1,3,3,1,setembro,0,30,0.0,-2.1451057751777265,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV3_SP3_C2.mat,defeituoso,1,3,3,2,setembro,2,30,0.0,-2.3997410965643278,saudavel,False,OCSVM resíduo SP,set_nov
+F1_SV3_SP3_C3.mat,defeituoso,1,3,3,3,setembro,3,10,0.0,-2.4138840435879207,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV1_SP1_C1.mat,defeituoso,2,1,1,1,setembro,2,30,0.0,-0.030700661841171817,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV1_SP1_C2.mat,defeituoso,2,1,1,2,setembro,0,30,0.0,-0.27385260799797106,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV1_SP1_C3.mat,defeituoso,2,1,1,3,setembro,3,10,0.0,-2.3843307959350337,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV1_SP2_C1.mat,defeituoso,2,1,2,1,setembro,3,30,0.0,-0.029622669778643695,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV1_SP2_C2.mat,defeituoso,2,1,2,2,setembro,0,30,0.0,-0.029622669778643695,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV1_SP2_C3.mat,defeituoso,2,1,2,3,setembro,2,10,0.0,-2.3122560055958528,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV1_SP3_C1.mat,defeituoso,2,1,3,1,setembro,1,30,0.0,-1.3413467317556025,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV1_SP3_C2.mat,defeituoso,2,1,3,2,setembro,4,30,0.0,-2.264217956385646,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV1_SP3_C3.mat,defeituoso,2,1,3,3,setembro,4,10,0.0,-2.4255530767128564,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV2_SP1_C1.mat,defeituoso,2,2,1,1,setembro,0,30,0.0,-0.030700661841171817,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV2_SP1_C2.mat,defeituoso,2,2,1,2,setembro,0,30,0.0,-0.030700661841171817,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV2_SP1_C3.mat,defeituoso,2,2,1,3,setembro,0,10,0.0,-2.4277721751786165,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV2_SP2_C1.mat,defeituoso,2,2,2,1,setembro,1,30,0.0,-0.029622669778643695,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV2_SP2_C2.mat,defeituoso,2,2,2,2,setembro,1,30,0.0,-0.029622669778643695,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV2_SP2_C3.mat,defeituoso,2,2,2,3,setembro,2,10,0.0,-2.4134118652597234,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV2_SP3_C1.mat,defeituoso,2,2,3,1,setembro,3,30,0.0,-1.2869885142684452,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV2_SP3_C2.mat,defeituoso,2,2,3,2,setembro,3,30,0.0,-1.8373616236843215,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV2_SP3_C3.mat,defeituoso,2,2,3,3,setembro,2,10,0.0,-2.389546406808863,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV3_SP1_C1.mat,defeituoso,2,3,1,1,setembro,3,30,0.0,-0.030700661841171817,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV3_SP1_C2.mat,defeituoso,2,3,1,2,setembro,3,30,0.0,-0.030700661841171817,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV3_SP1_C3.mat,defeituoso,2,3,1,3,setembro,4,10,0.0,-2.430741368928066,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV3_SP2_C1.mat,defeituoso,2,3,2,1,setembro,0,30,0.0,-0.029622669778643695,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV3_SP2_C2.mat,defeituoso,2,3,2,2,setembro,0,30,0.0,-0.029622669778643695,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV3_SP2_C3.mat,defeituoso,2,3,2,3,setembro,4,10,0.0,-2.423124709876979,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV3_SP3_C1.mat,defeituoso,2,3,3,1,setembro,3,30,0.0,-1.7979457633685239,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV3_SP3_C2.mat,defeituoso,2,3,3,2,setembro,1,30,0.0,-1.580008136589762,saudavel,False,OCSVM resíduo SP,set_nov
+F2_SV3_SP3_C3.mat,defeituoso,2,3,3,3,setembro,0,10,0.0,-2.362494108464391,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV1_SP1_C1.mat,defeituoso,3,1,1,1,setembro,3,30,0.0,-0.513278176865041,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV1_SP1_C2.mat,defeituoso,3,1,1,2,setembro,1,30,0.0,-0.030700661841171817,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV1_SP1_C3.mat,defeituoso,3,1,1,3,setembro,1,10,0.0,-2.354678510364769,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV1_SP2_C1.mat,defeituoso,3,1,2,1,setembro,4,30,0.0,-0.6945107598844208,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV1_SP2_C2.mat,defeituoso,3,1,2,2,setembro,0,30,0.0,-0.029622669778643695,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV1_SP2_C3.mat,defeituoso,3,1,2,3,setembro,3,10,0.0,-2.213426530740494,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV1_SP3_C1.mat,defeituoso,3,1,3,1,setembro,4,30,0.0,-2.319724159289179,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV1_SP3_C2.mat,defeituoso,3,1,3,2,setembro,2,30,0.0,-1.2437315477916355,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV1_SP3_C3.mat,defeituoso,3,1,3,3,setembro,2,10,0.0,-2.2688543200938476,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV2_SP1_C1.mat,defeituoso,3,2,1,1,setembro,2,30,0.0,-0.030700661841171817,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV2_SP1_C2.mat,defeituoso,3,2,1,2,setembro,1,30,0.0,-0.030700661841171817,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV2_SP1_C3.mat,defeituoso,3,2,1,3,setembro,3,10,0.0,-1.9842621376083778,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV2_SP2_C1.mat,defeituoso,3,2,2,1,setembro,1,30,0.0,-2.300180603890875,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV2_SP2_C2.mat,defeituoso,3,2,2,2,setembro,0,30,0.0,-0.029622669778643695,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV2_SP2_C3.mat,defeituoso,3,2,2,3,setembro,4,10,0.0,-2.1720458488709724,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV2_SP3_C1.mat,defeituoso,3,2,3,1,setembro,0,30,0.0,-2.1658871510782607,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV2_SP3_C2.mat,defeituoso,3,2,3,2,setembro,4,30,0.0,-0.6340288795673026,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV2_SP3_C3.mat,defeituoso,3,2,3,3,setembro,0,10,0.0,-2.2074469525573743,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV3_SP1_C1.mat,defeituoso,3,3,1,1,setembro,2,30,0.0,-0.30803745593692466,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV3_SP1_C2.mat,defeituoso,3,3,1,2,setembro,4,30,0.0,-0.030700661841171817,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV3_SP1_C3.mat,defeituoso,3,3,1,3,setembro,1,10,0.0,-1.5766637917905224,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV3_SP2_C1.mat,defeituoso,3,3,2,1,setembro,3,30,0.0,-0.07006505033649923,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV3_SP2_C2.mat,defeituoso,3,3,2,2,setembro,1,30,0.0,-0.029622669778643695,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV3_SP2_C3.mat,defeituoso,3,3,2,3,setembro,0,10,0.0,-2.2614758745585846,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV3_SP3_C1.mat,defeituoso,3,3,3,1,setembro,3,30,0.0,-2.25327482908755,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV3_SP3_C2.mat,defeituoso,3,3,3,2,setembro,2,30,0.0,-1.461182581895544,saudavel,False,OCSVM resíduo SP,set_nov
+F3_SV3_SP3_C3.mat,defeituoso,3,3,3,3,setembro,2,10,0.0,-2.1695564244239582,saudavel,False,OCSVM resíduo SP,set_nov
+F0_SV0_SP1_C1_R1.mat,saudavel,0,0,1,1,setembro,4,30,0.0,-0.39991792485161115,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP1_C1_R2.mat,saudavel,0,0,1,1,novembro,1,30,0.0,-0.6891841242906298,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP1_C1_R3.mat,saudavel,0,0,1,1,novembro,0,30,0.0,-0.430375064868878,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP1_C3_R1.mat,saudavel,0,0,1,3,setembro,2,10,0.0,-0.718614839986782,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP1_C3_R2.mat,saudavel,0,0,1,3,novembro,0,30,0.5,0.028439405915548388,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP1_C3_R3.mat,saudavel,0,0,1,3,novembro,3,30,0.0,-0.763036003911918,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP2_C1_R1.mat,saudavel,0,0,2,1,setembro,1,30,0.0,-0.6674937400331737,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP2_C1_R2.mat,saudavel,0,0,2,1,novembro,2,30,0.0,-0.6731521679381745,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP2_C1_R3.mat,saudavel,0,0,2,1,novembro,3,30,0.0,-0.8146666019079167,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP2_C3_R1.mat,saudavel,0,0,2,3,setembro,0,10,0.0,-0.5057487360647126,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP2_C3_R2.mat,saudavel,0,0,2,3,novembro,1,30,0.0,-0.6721499788986085,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP2_C3_R3.mat,saudavel,0,0,2,3,novembro,4,30,0.0,-0.3649714478120476,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP3_C1_R1.mat,saudavel,0,0,3,1,setembro,2,30,0.0,-0.6978708126242537,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP3_C1_R2.mat,saudavel,0,0,3,1,novembro,4,30,0.0,-0.3677467683320943,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP3_C1_R3.mat,saudavel,0,0,3,1,novembro,1,30,0.0,-0.6846846677487683,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP3_C3_R1.mat,saudavel,0,0,3,3,setembro,2,10,0.0,-0.7806928300577303,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP3_C3_R2.mat,saudavel,0,0,3,3,novembro,3,30,0.0,-0.7774934029420879,saudavel,True,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP3_C3_R3.mat,saudavel,0,0,3,3,novembro,0,30,0.0,-0.4318031359957648,saudavel,True,OCSVM resíduo SP + tensão,cv
+F1_SV1_SP1_C1.mat,defeituoso,1,1,1,1,setembro,4,30,0.0,-0.37462117711559584,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV1_SP1_C2.mat,defeituoso,1,1,1,2,setembro,4,30,0.06666666666666667,-0.4131879067390867,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV1_SP1_C3.mat,defeituoso,1,1,1,3,setembro,4,10,0.0,-0.4221266252904803,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV1_SP2_C1.mat,defeituoso,1,1,2,1,setembro,3,30,0.0,-0.7895775440585546,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV1_SP2_C2.mat,defeituoso,1,1,2,2,setembro,1,30,0.0,-0.6973027518024972,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV1_SP2_C3.mat,defeituoso,1,1,2,3,setembro,3,10,0.0,-0.7975678872055858,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV1_SP3_C1.mat,defeituoso,1,1,3,1,setembro,1,30,0.0,-0.6778555392811039,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV1_SP3_C2.mat,defeituoso,1,1,3,2,setembro,3,30,0.0,-0.7913443952632861,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV1_SP3_C3.mat,defeituoso,1,1,3,3,setembro,1,10,0.0,-0.4824885063275235,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV2_SP1_C1.mat,defeituoso,1,2,1,1,setembro,0,30,0.0,-0.4338910224739112,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV2_SP1_C2.mat,defeituoso,1,2,1,2,setembro,2,30,0.0,-0.7129193621718715,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV2_SP1_C3.mat,defeituoso,1,2,1,3,setembro,4,10,0.0,-0.3873484798700937,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV2_SP2_C1.mat,defeituoso,1,2,2,1,setembro,4,30,0.0,-0.3649853215157255,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV2_SP2_C2.mat,defeituoso,1,2,2,2,setembro,2,30,0.0,-0.6730458189175894,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV2_SP2_C3.mat,defeituoso,1,2,2,3,setembro,2,10,0.9,1.1793130046721045,defeituoso,True,OCSVM resíduo SP + tensão,cv
+F1_SV2_SP3_C1.mat,defeituoso,1,2,3,1,setembro,0,30,0.0,-0.4304294960109867,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV2_SP3_C2.mat,defeituoso,1,2,3,2,setembro,4,30,0.0,-0.36509438230916924,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV2_SP3_C3.mat,defeituoso,1,2,3,3,setembro,1,10,1.0,0.2963557880575882,defeituoso,True,OCSVM resíduo SP + tensão,cv
+F1_SV3_SP1_C1.mat,defeituoso,1,3,1,1,setembro,1,30,0.0,-0.6763991560657865,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV3_SP1_C2.mat,defeituoso,1,3,1,2,setembro,2,30,0.0,-0.673590910026296,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV3_SP1_C3.mat,defeituoso,1,3,1,3,setembro,3,10,0.0,-0.818805934071912,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV3_SP2_C1.mat,defeituoso,1,3,2,1,setembro,1,30,0.0,-0.6665801778421736,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV3_SP2_C2.mat,defeituoso,1,3,2,2,setembro,4,30,0.0,-0.36444764605543645,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV3_SP2_C3.mat,defeituoso,1,3,2,3,setembro,2,10,0.7,0.2626365731615712,defeituoso,True,OCSVM resíduo SP + tensão,cv
+F1_SV3_SP3_C1.mat,defeituoso,1,3,3,1,setembro,0,30,0.0,-0.4299020356675267,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV3_SP3_C2.mat,defeituoso,1,3,3,2,setembro,2,30,0.0,-0.7002282966362445,saudavel,False,OCSVM resíduo SP + tensão,cv
+F1_SV3_SP3_C3.mat,defeituoso,1,3,3,3,setembro,3,10,0.0,-0.9101206275218905,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV1_SP1_C1.mat,defeituoso,2,1,1,1,setembro,2,30,0.0,-0.7708397963080311,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV1_SP1_C2.mat,defeituoso,2,1,1,2,setembro,0,30,0.0,-0.4286108919140861,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV1_SP1_C3.mat,defeituoso,2,1,1,3,setembro,3,10,0.0,-0.7603430480742968,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV1_SP2_C1.mat,defeituoso,2,1,2,1,setembro,3,30,0.0,-0.8423670701976627,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV1_SP2_C2.mat,defeituoso,2,1,2,2,setembro,0,30,0.0,-0.4895407517086867,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV1_SP2_C3.mat,defeituoso,2,1,2,3,setembro,2,10,0.0,-0.7612526640987434,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV1_SP3_C1.mat,defeituoso,2,1,3,1,setembro,1,30,0.0,-0.7303616066394933,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV1_SP3_C2.mat,defeituoso,2,1,3,2,setembro,4,30,0.0,-0.3738867707094373,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV1_SP3_C3.mat,defeituoso,2,1,3,3,setembro,4,10,0.0,-0.5097156892425674,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV2_SP1_C1.mat,defeituoso,2,2,1,1,setembro,0,30,0.4666666666666667,-0.05760468635263427,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV2_SP1_C2.mat,defeituoso,2,2,1,2,setembro,0,30,0.06666666666666667,-0.4258345999906865,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV2_SP1_C3.mat,defeituoso,2,2,1,3,setembro,0,10,0.0,-0.43084395829706823,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV2_SP2_C1.mat,defeituoso,2,2,2,1,setembro,1,30,0.0,-0.7767209669637489,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV2_SP2_C2.mat,defeituoso,2,2,2,2,setembro,1,30,0.0,-0.6858206857730127,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV2_SP2_C3.mat,defeituoso,2,2,2,3,setembro,2,10,0.0,-0.6729606877457464,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV2_SP3_C1.mat,defeituoso,2,2,3,1,setembro,3,30,0.03333333333333333,-0.8483444286881525,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV2_SP3_C2.mat,defeituoso,2,2,3,2,setembro,3,30,0.0,-0.8174470036152921,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV2_SP3_C3.mat,defeituoso,2,2,3,3,setembro,2,10,0.0,-0.7273430813636783,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV3_SP1_C1.mat,defeituoso,2,3,1,1,setembro,3,30,0.0,-0.7689317518845296,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV3_SP1_C2.mat,defeituoso,2,3,1,2,setembro,3,30,0.0,-0.7677494909069056,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV3_SP1_C3.mat,defeituoso,2,3,1,3,setembro,4,10,0.0,-0.3898616271359572,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV3_SP2_C1.mat,defeituoso,2,3,2,1,setembro,0,30,0.0,-0.5172083147483169,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV3_SP2_C2.mat,defeituoso,2,3,2,2,setembro,0,30,0.0,-0.518571224052355,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV3_SP2_C3.mat,defeituoso,2,3,2,3,setembro,4,10,0.0,-0.43774531490613855,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV3_SP3_C1.mat,defeituoso,2,3,3,1,setembro,3,30,0.06666666666666667,-0.8024826033463173,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV3_SP3_C2.mat,defeituoso,2,3,3,2,setembro,1,30,0.0,-0.6848656111306135,saudavel,False,OCSVM resíduo SP + tensão,cv
+F2_SV3_SP3_C3.mat,defeituoso,2,3,3,3,setembro,0,10,0.0,-0.4785633107749385,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV1_SP1_C1.mat,defeituoso,3,1,1,1,setembro,3,30,0.0,-0.7646966952172218,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV1_SP1_C2.mat,defeituoso,3,1,1,2,setembro,1,30,0.0,-0.6704249236725399,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV1_SP1_C3.mat,defeituoso,3,1,1,3,setembro,1,10,0.0,-0.6718790657967948,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV1_SP2_C1.mat,defeituoso,3,1,2,1,setembro,4,30,0.0,-0.36441968200405706,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV1_SP2_C2.mat,defeituoso,3,1,2,2,setembro,0,30,0.0,-0.5252271928968,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV1_SP2_C3.mat,defeituoso,3,1,2,3,setembro,3,10,0.0,-0.9711266654990549,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV1_SP3_C1.mat,defeituoso,3,1,3,1,setembro,4,30,0.23333333333333334,-0.36459862032878076,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV1_SP3_C2.mat,defeituoso,3,1,3,2,setembro,2,30,0.0,-0.7256813962456166,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV1_SP3_C3.mat,defeituoso,3,1,3,3,setembro,2,10,0.0,-0.7401687530742613,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV2_SP1_C1.mat,defeituoso,3,2,1,1,setembro,2,30,1.0,3.4893377287544745,defeituoso,True,OCSVM resíduo SP + tensão,cv
+F3_SV2_SP1_C2.mat,defeituoso,3,2,1,2,setembro,1,30,0.0,-0.7904910578400455,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV2_SP1_C3.mat,defeituoso,3,2,1,3,setembro,3,10,0.0,-0.7664929635620097,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV2_SP2_C1.mat,defeituoso,3,2,2,1,setembro,1,30,0.0,-0.6925735792202521,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV2_SP2_C2.mat,defeituoso,3,2,2,2,setembro,0,30,0.23333333333333334,-0.47193519252879,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV2_SP2_C3.mat,defeituoso,3,2,2,3,setembro,4,10,0.0,-0.4515635604259267,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV2_SP3_C1.mat,defeituoso,3,2,3,1,setembro,0,30,0.0,-0.43201556208960223,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV2_SP3_C2.mat,defeituoso,3,2,3,2,setembro,4,30,0.43333333333333335,-0.26364379175193475,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV2_SP3_C3.mat,defeituoso,3,2,3,3,setembro,0,10,0.0,-0.4448395015020481,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV3_SP1_C1.mat,defeituoso,3,3,1,1,setembro,2,30,0.0,-0.6805805846518469,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV3_SP1_C2.mat,defeituoso,3,3,1,2,setembro,4,30,0.16666666666666666,-0.15476579554253678,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV3_SP1_C3.mat,defeituoso,3,3,1,3,setembro,1,10,0.0,-0.6661227117372421,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV3_SP2_C1.mat,defeituoso,3,3,2,1,setembro,3,30,0.0,-0.8100413226588001,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV3_SP2_C2.mat,defeituoso,3,3,2,2,setembro,1,30,0.26666666666666666,-0.669897247323382,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV3_SP2_C3.mat,defeituoso,3,3,2,3,setembro,0,10,0.0,-0.43042011648174405,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV3_SP3_C1.mat,defeituoso,3,3,3,1,setembro,3,30,0.03333333333333333,-0.7914053757637833,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV3_SP3_C2.mat,defeituoso,3,3,3,2,setembro,2,30,0.0,-0.7132561487099167,saudavel,False,OCSVM resíduo SP + tensão,cv
+F3_SV3_SP3_C3.mat,defeituoso,3,3,3,3,setembro,2,10,0.0,-0.6996689058661452,saudavel,False,OCSVM resíduo SP + tensão,cv
+F0_SV0_SP1_C1_R1.mat,saudavel,0,0,1,1,setembro,4,30,0.0,-0.39780122722308553,saudavel,True,OCSVM resíduo SP + tensão,nov_set
+F0_SV0_SP1_C3_R1.mat,saudavel,0,0,1,3,setembro,2,10,0.0,-0.4102803585650725,saudavel,True,OCSVM resíduo SP + tensão,nov_set
+F0_SV0_SP2_C1_R1.mat,saudavel,0,0,2,1,setembro,1,30,0.0,-0.3629864713897757,saudavel,True,OCSVM resíduo SP + tensão,nov_set
+F0_SV0_SP2_C3_R1.mat,saudavel,0,0,2,3,setembro,0,10,0.0,-0.36709557069554277,saudavel,True,OCSVM resíduo SP + tensão,nov_set
+F0_SV0_SP3_C1_R1.mat,saudavel,0,0,3,1,setembro,2,30,0.0,-0.37852511146344203,saudavel,True,OCSVM resíduo SP + tensão,nov_set
+F0_SV0_SP3_C3_R1.mat,saudavel,0,0,3,3,setembro,2,10,0.0,-0.5437864647454833,saudavel,True,OCSVM resíduo SP + tensão,nov_set
+F1_SV1_SP1_C1.mat,defeituoso,1,1,1,1,setembro,4,30,0.0,-0.36537947138204485,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV1_SP1_C2.mat,defeituoso,1,1,1,2,setembro,4,30,0.03333333333333333,-0.41230182244264113,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV1_SP1_C3.mat,defeituoso,1,1,1,3,setembro,4,10,0.0,-0.4206912825774467,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV1_SP2_C1.mat,defeituoso,1,1,2,1,setembro,3,30,0.0,-0.36454931972762195,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV1_SP2_C2.mat,defeituoso,1,1,2,2,setembro,1,30,0.0,-0.36322434631959144,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV1_SP2_C3.mat,defeituoso,1,1,2,3,setembro,3,10,0.2,-0.2638362958350684,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV1_SP3_C1.mat,defeituoso,1,1,3,1,setembro,1,30,0.0,-0.3661062426901016,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV1_SP3_C2.mat,defeituoso,1,1,3,2,setembro,3,30,0.0,-0.372903565691582,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV1_SP3_C3.mat,defeituoso,1,1,3,3,setembro,1,10,0.0,-0.33217257304149994,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV2_SP1_C1.mat,defeituoso,1,2,1,1,setembro,0,30,0.0,-0.3690092027553229,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV2_SP1_C2.mat,defeituoso,1,2,1,2,setembro,2,30,0.0,-0.41209975275807187,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV2_SP1_C3.mat,defeituoso,1,2,1,3,setembro,4,10,0.0,-0.3863268227468919,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV2_SP2_C1.mat,defeituoso,1,2,2,1,setembro,4,30,0.0,-0.36173324020952924,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV2_SP2_C2.mat,defeituoso,1,2,2,2,setembro,2,30,0.0,-0.3638149655172205,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV2_SP2_C3.mat,defeituoso,1,2,2,3,setembro,2,10,0.9,0.9877375663548515,defeituoso,True,OCSVM resíduo SP + tensão,nov_set
+F1_SV2_SP3_C1.mat,defeituoso,1,2,3,1,setembro,0,30,0.0,-0.36563292877501286,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV2_SP3_C2.mat,defeituoso,1,2,3,2,setembro,4,30,0.0,-0.3738963490012137,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV2_SP3_C3.mat,defeituoso,1,2,3,3,setembro,1,10,1.0,0.3669947719557505,defeituoso,True,OCSVM resíduo SP + tensão,nov_set
+F1_SV3_SP1_C1.mat,defeituoso,1,3,1,1,setembro,1,30,0.0,-0.38269596070639444,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV3_SP1_C2.mat,defeituoso,1,3,1,2,setembro,2,30,0.0,-0.40269666782030233,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV3_SP1_C3.mat,defeituoso,1,3,1,3,setembro,3,10,0.0,-0.4191585782625269,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV3_SP2_C1.mat,defeituoso,1,3,2,1,setembro,1,30,0.0,-0.36451795077559,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV3_SP2_C2.mat,defeituoso,1,3,2,2,setembro,4,30,0.0,-0.36318202438849156,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV3_SP2_C3.mat,defeituoso,1,3,2,3,setembro,2,10,0.9,0.47269747295628894,defeituoso,True,OCSVM resíduo SP + tensão,nov_set
+F1_SV3_SP3_C1.mat,defeituoso,1,3,3,1,setembro,0,30,0.0,-0.3647035399813634,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV3_SP3_C2.mat,defeituoso,1,3,3,2,setembro,2,30,0.0,-0.36653156585134994,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F1_SV3_SP3_C3.mat,defeituoso,1,3,3,3,setembro,3,10,0.0,-0.48998618608370026,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV1_SP1_C1.mat,defeituoso,2,1,1,1,setembro,2,30,0.0,-0.4473520189664386,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV1_SP1_C2.mat,defeituoso,2,1,1,2,setembro,0,30,0.0,-0.3689987626878988,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV1_SP1_C3.mat,defeituoso,2,1,1,3,setembro,3,10,0.0,-0.39488468486324946,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV1_SP2_C1.mat,defeituoso,2,1,2,1,setembro,3,30,0.0,-0.46712352852334904,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV1_SP2_C2.mat,defeituoso,2,1,2,2,setembro,0,30,0.0,-0.397410362430501,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV1_SP2_C3.mat,defeituoso,2,1,2,3,setembro,2,10,0.0,-0.38920819515362837,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV1_SP3_C1.mat,defeituoso,2,1,3,1,setembro,1,30,0.0,-0.39991859199460933,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV1_SP3_C2.mat,defeituoso,2,1,3,2,setembro,4,30,0.0,-0.3781902161130235,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV1_SP3_C3.mat,defeituoso,2,1,3,3,setembro,4,10,0.0,-0.48669631539639324,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV2_SP1_C1.mat,defeituoso,2,2,1,1,setembro,0,30,0.0,-0.45772864751469333,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV2_SP1_C2.mat,defeituoso,2,2,1,2,setembro,0,30,0.0,-0.3629637025456758,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV2_SP1_C3.mat,defeituoso,2,2,1,3,setembro,0,10,0.0,-0.37824759171316136,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV2_SP2_C1.mat,defeituoso,2,2,2,1,setembro,1,30,0.0,-0.48784582160458556,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV2_SP2_C2.mat,defeituoso,2,2,2,2,setembro,1,30,0.0,-0.4032281012974479,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV2_SP2_C3.mat,defeituoso,2,2,2,3,setembro,2,10,0.0,-0.36139950853028147,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV2_SP3_C1.mat,defeituoso,2,2,3,1,setembro,3,30,0.06666666666666667,-0.4029440786084486,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV2_SP3_C2.mat,defeituoso,2,2,3,2,setembro,3,30,0.0,-0.3851764066417065,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV2_SP3_C3.mat,defeituoso,2,2,3,3,setembro,2,10,0.0,-0.4256114686336845,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV3_SP1_C1.mat,defeituoso,2,3,1,1,setembro,3,30,0.0,-0.37297991714992484,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV3_SP1_C2.mat,defeituoso,2,3,1,2,setembro,3,30,0.0,-0.3867377913273451,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV3_SP1_C3.mat,defeituoso,2,3,1,3,setembro,4,10,0.0,-0.38802713963280455,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV3_SP2_C1.mat,defeituoso,2,3,2,1,setembro,0,30,0.0,-0.429936679963864,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV3_SP2_C2.mat,defeituoso,2,3,2,2,setembro,0,30,0.0,-0.4590942496518893,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV3_SP2_C3.mat,defeituoso,2,3,2,3,setembro,4,10,0.0,-0.36951282281127185,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV3_SP3_C1.mat,defeituoso,2,3,3,1,setembro,3,30,0.13333333333333333,-0.37836768414791977,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV3_SP3_C2.mat,defeituoso,2,3,3,2,setembro,1,30,0.0,-0.3861801980697279,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F2_SV3_SP3_C3.mat,defeituoso,2,3,3,3,setembro,0,10,0.0,-0.46759037336612863,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV1_SP1_C1.mat,defeituoso,3,1,1,1,setembro,3,30,0.0,-0.3724594552662741,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV1_SP1_C2.mat,defeituoso,3,1,1,2,setembro,1,30,0.0,-0.37646209532855224,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV1_SP1_C3.mat,defeituoso,3,1,1,3,setembro,1,10,0.0,-0.377168065596436,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV1_SP2_C1.mat,defeituoso,3,1,2,1,setembro,4,30,0.0,-0.3638526339085768,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV1_SP2_C2.mat,defeituoso,3,1,2,2,setembro,0,30,0.0,-0.4969101224932908,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV1_SP2_C3.mat,defeituoso,3,1,2,3,setembro,3,10,0.0,-0.3639395999953101,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV1_SP3_C1.mat,defeituoso,3,1,3,1,setembro,4,30,0.13333333333333333,-0.3605312592017351,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV1_SP3_C2.mat,defeituoso,3,1,3,2,setembro,2,30,0.03333333333333333,-0.39824999341229583,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV1_SP3_C3.mat,defeituoso,3,1,3,3,setembro,2,10,0.0,-0.4654054784638797,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV2_SP1_C1.mat,defeituoso,3,2,1,1,setembro,2,30,0.9,2.291176630277959,defeituoso,True,OCSVM resíduo SP + tensão,nov_set
+F3_SV2_SP1_C2.mat,defeituoso,3,2,1,2,setembro,1,30,0.0,-0.48637099081307733,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV2_SP1_C3.mat,defeituoso,3,2,1,3,setembro,3,10,0.0,-0.36809512764473507,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV2_SP2_C1.mat,defeituoso,3,2,2,1,setembro,1,30,0.0,-0.3618716170128251,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV2_SP2_C2.mat,defeituoso,3,2,2,2,setembro,0,30,0.06666666666666667,-0.46232074553769875,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV2_SP2_C3.mat,defeituoso,3,2,2,3,setembro,4,10,0.0,-0.3773867350149267,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV2_SP3_C1.mat,defeituoso,3,2,3,1,setembro,0,30,0.0,-0.3719058783000697,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV2_SP3_C2.mat,defeituoso,3,2,3,2,setembro,4,30,0.26666666666666666,-0.37703629878094214,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV2_SP3_C3.mat,defeituoso,3,2,3,3,setembro,0,10,0.0,-0.43455252796625055,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV3_SP1_C1.mat,defeituoso,3,3,1,1,setembro,2,30,0.0,-0.36985013541717904,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV3_SP1_C2.mat,defeituoso,3,3,1,2,setembro,4,30,0.03333333333333333,-0.45563844104664275,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV3_SP1_C3.mat,defeituoso,3,3,1,3,setembro,1,10,0.0,-0.3610537864343244,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV3_SP2_C1.mat,defeituoso,3,3,2,1,setembro,3,30,0.0,-0.3706775880400852,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV3_SP2_C2.mat,defeituoso,3,3,2,2,setembro,1,30,0.4,-0.37965918780233454,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV3_SP2_C3.mat,defeituoso,3,3,2,3,setembro,0,10,0.0,-0.35981309020646934,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV3_SP3_C1.mat,defeituoso,3,3,3,1,setembro,3,30,0.03333333333333333,-0.37272991679204504,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV3_SP3_C2.mat,defeituoso,3,3,3,2,setembro,2,30,0.0,-0.4049745900965218,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F3_SV3_SP3_C3.mat,defeituoso,3,3,3,3,setembro,2,10,0.0,-0.4090697730979831,saudavel,False,OCSVM resíduo SP + tensão,nov_set
+F0_SV0_SP1_C1_R2.mat,saudavel,0,0,1,1,novembro,1,30,0.0,-1.5710881287233698,saudavel,True,OCSVM resíduo SP + tensão,set_nov
+F0_SV0_SP1_C1_R3.mat,saudavel,0,0,1,1,novembro,0,30,0.0,-1.5771486213330879,saudavel,True,OCSVM resíduo SP + tensão,set_nov
+F0_SV0_SP1_C3_R2.mat,saudavel,0,0,1,3,novembro,0,30,0.0,-0.40846265275275817,saudavel,True,OCSVM resíduo SP + tensão,set_nov
+F0_SV0_SP1_C3_R3.mat,saudavel,0,0,1,3,novembro,3,30,0.0,-1.5696219054970661,saudavel,True,OCSVM resíduo SP + tensão,set_nov
+F0_SV0_SP2_C1_R2.mat,saudavel,0,0,2,1,novembro,2,30,0.0,-1.5641848702402597,saudavel,True,OCSVM resíduo SP + tensão,set_nov
+F0_SV0_SP2_C1_R3.mat,saudavel,0,0,2,1,novembro,3,30,0.0,-1.5669415356291063,saudavel,True,OCSVM resíduo SP + tensão,set_nov
+F0_SV0_SP2_C3_R2.mat,saudavel,0,0,2,3,novembro,1,30,0.0,-1.5667607796462617,saudavel,True,OCSVM resíduo SP + tensão,set_nov
+F0_SV0_SP2_C3_R3.mat,saudavel,0,0,2,3,novembro,4,30,0.0,-1.5669797568022876,saudavel,True,OCSVM resíduo SP + tensão,set_nov
+F0_SV0_SP3_C1_R2.mat,saudavel,0,0,3,1,novembro,4,30,0.0,-1.5930637514920254,saudavel,True,OCSVM resíduo SP + tensão,set_nov
+F0_SV0_SP3_C1_R3.mat,saudavel,0,0,3,1,novembro,1,30,0.0,-1.5959269136168146,saudavel,True,OCSVM resíduo SP + tensão,set_nov
+F0_SV0_SP3_C3_R2.mat,saudavel,0,0,3,3,novembro,3,30,0.0,-1.6025445468904156,saudavel,True,OCSVM resíduo SP + tensão,set_nov
+F0_SV0_SP3_C3_R3.mat,saudavel,0,0,3,3,novembro,0,30,0.0,-1.5782123594187951,saudavel,True,OCSVM resíduo SP + tensão,set_nov
+F1_SV1_SP1_C1.mat,defeituoso,1,1,1,1,setembro,4,30,0.0,-1.6293048271122208,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV1_SP1_C2.mat,defeituoso,1,1,1,2,setembro,4,30,0.0,-1.5698076351935784,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV1_SP1_C3.mat,defeituoso,1,1,1,3,setembro,4,10,0.0,-1.5817099616428707,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV1_SP2_C1.mat,defeituoso,1,1,2,1,setembro,3,30,0.0,-1.575516803798274,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV1_SP2_C2.mat,defeituoso,1,1,2,2,setembro,1,30,0.0,-1.5571954864444904,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV1_SP2_C3.mat,defeituoso,1,1,2,3,setembro,3,10,0.0,-1.6104784224319606,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV1_SP3_C1.mat,defeituoso,1,1,3,1,setembro,1,30,0.0,-1.5799286375687405,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV1_SP3_C2.mat,defeituoso,1,1,3,2,setembro,3,30,0.0,-1.5784478103582336,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV1_SP3_C3.mat,defeituoso,1,1,3,3,setembro,1,10,0.0,-1.562487624969821,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV2_SP1_C1.mat,defeituoso,1,2,1,1,setembro,0,30,0.0,-1.6310451042132867,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV2_SP1_C2.mat,defeituoso,1,2,1,2,setembro,2,30,0.0,-1.5538751152296637,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV2_SP1_C3.mat,defeituoso,1,2,1,3,setembro,4,10,0.0,-1.5185355242952625,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV2_SP2_C1.mat,defeituoso,1,2,2,1,setembro,4,30,0.0,-1.5670384312612138,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV2_SP2_C2.mat,defeituoso,1,2,2,2,setembro,2,30,0.0,-1.5715557179296369,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV2_SP2_C3.mat,defeituoso,1,2,2,3,setembro,2,10,0.0,-1.1064323993231389,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV2_SP3_C1.mat,defeituoso,1,2,3,1,setembro,0,30,0.0,-1.586085874675781,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV2_SP3_C2.mat,defeituoso,1,2,3,2,setembro,4,30,0.0,-1.5757924955816476,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV2_SP3_C3.mat,defeituoso,1,2,3,3,setembro,1,10,0.0,-1.5391087332076763,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV3_SP1_C1.mat,defeituoso,1,3,1,1,setembro,1,30,0.0,-1.6468408055582833,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV3_SP1_C2.mat,defeituoso,1,3,1,2,setembro,2,30,0.0,-1.5799781793736891,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV3_SP1_C3.mat,defeituoso,1,3,1,3,setembro,3,10,0.0,-1.5779162811267362,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV3_SP2_C1.mat,defeituoso,1,3,2,1,setembro,1,30,0.0,-1.5726831767684224,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV3_SP2_C2.mat,defeituoso,1,3,2,2,setembro,4,30,0.0,-1.569556509661565,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV3_SP2_C3.mat,defeituoso,1,3,2,3,setembro,2,10,0.0,-1.3745813473509285,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV3_SP3_C1.mat,defeituoso,1,3,3,1,setembro,0,30,0.0,-1.5794559444523877,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV3_SP3_C2.mat,defeituoso,1,3,3,2,setembro,2,30,0.0,-1.5821458119473018,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F1_SV3_SP3_C3.mat,defeituoso,1,3,3,3,setembro,3,10,0.0,-1.5653650783495738,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV1_SP1_C1.mat,defeituoso,2,1,1,1,setembro,2,30,0.0,-1.431679870439741,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV1_SP1_C2.mat,defeituoso,2,1,1,2,setembro,0,30,0.0,-1.5739707599638972,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV1_SP1_C3.mat,defeituoso,2,1,1,3,setembro,3,10,0.0,-1.5628359727824872,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV1_SP2_C1.mat,defeituoso,2,1,2,1,setembro,3,30,0.0,-1.5796311597343748,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV1_SP2_C2.mat,defeituoso,2,1,2,2,setembro,0,30,0.0,-1.576803896152784,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV1_SP2_C3.mat,defeituoso,2,1,2,3,setembro,2,10,0.0,-1.5239951403463061,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV1_SP3_C1.mat,defeituoso,2,1,3,1,setembro,1,30,0.0,-1.5609511183180755,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV1_SP3_C2.mat,defeituoso,2,1,3,2,setembro,4,30,0.0,-1.6043007329185872,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV1_SP3_C3.mat,defeituoso,2,1,3,3,setembro,4,10,0.0,-1.5641669309070494,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV2_SP1_C1.mat,defeituoso,2,2,1,1,setembro,0,30,0.0,-1.4254066964302625,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV2_SP1_C2.mat,defeituoso,2,2,1,2,setembro,0,30,0.0,-1.6239985228309715,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV2_SP1_C3.mat,defeituoso,2,2,1,3,setembro,0,10,0.0,-1.5840341878508357,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV2_SP2_C1.mat,defeituoso,2,2,2,1,setembro,1,30,0.0,-1.5473162691222493,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV2_SP2_C2.mat,defeituoso,2,2,2,2,setembro,1,30,0.0,-1.5737814036203388,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV2_SP2_C3.mat,defeituoso,2,2,2,3,setembro,2,10,0.0,-1.5800586028717274,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV2_SP3_C1.mat,defeituoso,2,2,3,1,setembro,3,30,0.0,-1.6043675049442305,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV2_SP3_C2.mat,defeituoso,2,2,3,2,setembro,3,30,0.0,-1.5975559860280435,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV2_SP3_C3.mat,defeituoso,2,2,3,3,setembro,2,10,0.0,-1.5671848218426363,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV3_SP1_C1.mat,defeituoso,2,3,1,1,setembro,3,30,0.0,-1.645811392814052,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV3_SP1_C2.mat,defeituoso,2,3,1,2,setembro,3,30,0.0,-1.6168916548978125,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV3_SP1_C3.mat,defeituoso,2,3,1,3,setembro,4,10,0.0,-1.574944185945205,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV3_SP2_C1.mat,defeituoso,2,3,2,1,setembro,0,30,0.0,-1.575606969252993,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV3_SP2_C2.mat,defeituoso,2,3,2,2,setembro,0,30,0.0,-1.5684078569058728,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV3_SP2_C3.mat,defeituoso,2,3,2,3,setembro,4,10,0.0,-1.5181449411602388,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV3_SP3_C1.mat,defeituoso,2,3,3,1,setembro,3,30,0.0,-1.5961313756565927,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV3_SP3_C2.mat,defeituoso,2,3,3,2,setembro,1,30,0.0,-1.5990821765197714,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F2_SV3_SP3_C3.mat,defeituoso,2,3,3,3,setembro,0,10,0.0,-1.5645348451396832,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV1_SP1_C1.mat,defeituoso,3,1,1,1,setembro,3,30,0.0,-1.5765174350988684,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV1_SP1_C2.mat,defeituoso,3,1,1,2,setembro,1,30,0.0,-1.6642885420266715,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV1_SP1_C3.mat,defeituoso,3,1,1,3,setembro,1,10,0.0,-1.5846321686430862,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV1_SP2_C1.mat,defeituoso,3,1,2,1,setembro,4,30,0.0,-1.5748598278942156,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV1_SP2_C2.mat,defeituoso,3,1,2,2,setembro,0,30,0.0,-1.5732814909122204,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV1_SP2_C3.mat,defeituoso,3,1,2,3,setembro,3,10,0.0,-1.5285830964651859,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV1_SP3_C1.mat,defeituoso,3,1,3,1,setembro,4,30,0.0,-1.5744316823264326,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV1_SP3_C2.mat,defeituoso,3,1,3,2,setembro,2,30,0.0,-1.5890128859443484,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV1_SP3_C3.mat,defeituoso,3,1,3,3,setembro,2,10,0.0,-1.564044281165044,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV2_SP1_C1.mat,defeituoso,3,2,1,1,setembro,2,30,0.0,-0.0028636085407758305,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV2_SP1_C2.mat,defeituoso,3,2,1,2,setembro,1,30,0.0,-1.1130612604726513,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV2_SP1_C3.mat,defeituoso,3,2,1,3,setembro,3,10,0.0,-1.5999532311050264,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV2_SP2_C1.mat,defeituoso,3,2,2,1,setembro,1,30,0.0,-1.5476141223937714,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV2_SP2_C2.mat,defeituoso,3,2,2,2,setembro,0,30,0.0,-1.5707881816383846,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV2_SP2_C3.mat,defeituoso,3,2,2,3,setembro,4,10,0.0,-1.5126817198245492,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV2_SP3_C1.mat,defeituoso,3,2,3,1,setembro,0,30,0.0,-1.5826274909324063,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV2_SP3_C2.mat,defeituoso,3,2,3,2,setembro,4,30,0.0,-1.5830589200728096,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV2_SP3_C3.mat,defeituoso,3,2,3,3,setembro,0,10,0.0,-1.56461768137645,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV3_SP1_C1.mat,defeituoso,3,3,1,1,setembro,2,30,0.0,-1.6208068639985327,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV3_SP1_C2.mat,defeituoso,3,3,1,2,setembro,4,30,0.0,-0.45895995591051775,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV3_SP1_C3.mat,defeituoso,3,3,1,3,setembro,1,10,0.0,-1.6429713882167059,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV3_SP2_C1.mat,defeituoso,3,3,2,1,setembro,3,30,0.0,-1.5671474377709187,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV3_SP2_C2.mat,defeituoso,3,3,2,2,setembro,1,30,0.0,-1.5527453775008004,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV3_SP2_C3.mat,defeituoso,3,3,2,3,setembro,0,10,0.0,-1.531982750588482,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV3_SP3_C1.mat,defeituoso,3,3,3,1,setembro,3,30,0.0,-1.5840542607968375,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV3_SP3_C2.mat,defeituoso,3,3,3,2,setembro,2,30,0.0,-1.594107488397107,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F3_SV3_SP3_C3.mat,defeituoso,3,3,3,3,setembro,2,10,0.0,-1.5659898446043239,saudavel,False,OCSVM resíduo SP + tensão,set_nov
+F0_SV0_SP1_C1_R1.mat,saudavel,0,0,1,1,setembro,4,30,0.0,-0.4323661955101761,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP1_C1_R2.mat,saudavel,0,0,1,1,novembro,1,30,0.0,-0.7299366004454684,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP1_C1_R3.mat,saudavel,0,0,1,1,novembro,0,30,0.0,-0.5036713552742236,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP1_C3_R1.mat,saudavel,0,0,1,3,setembro,2,10,0.0,-0.37019494162091116,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP1_C3_R2.mat,saudavel,0,0,1,3,novembro,0,30,0.16666666666666666,-0.4924993958789663,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP1_C3_R3.mat,saudavel,0,0,1,3,novembro,3,30,0.0,-0.959604039401615,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP2_C1_R1.mat,saudavel,0,0,2,1,setembro,1,30,0.0,-0.7520513655139589,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP2_C1_R2.mat,saudavel,0,0,2,1,novembro,2,30,0.0,-0.34839067789505096,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP2_C1_R3.mat,saudavel,0,0,2,1,novembro,3,30,0.0,-0.923833277893952,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP2_C3_R1.mat,saudavel,0,0,2,3,setembro,0,10,0.0,-0.4990087930452587,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP2_C3_R2.mat,saudavel,0,0,2,3,novembro,1,30,0.0,-0.7724417158983408,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP2_C3_R3.mat,saudavel,0,0,2,3,novembro,4,30,0.0,-0.4291780797217153,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP3_C1_R1.mat,saudavel,0,0,3,1,setembro,2,30,0.0,-0.37164549378513545,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP3_C1_R2.mat,saudavel,0,0,3,1,novembro,4,30,0.0,-0.4478567583894222,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP3_C1_R3.mat,saudavel,0,0,3,1,novembro,1,30,0.0,-0.7594412982044458,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP3_C3_R1.mat,saudavel,0,0,3,3,setembro,2,10,0.0,-0.4909334966515684,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP3_C3_R2.mat,saudavel,0,0,3,3,novembro,3,30,0.0,-0.9286848392130214,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP3_C3_R3.mat,saudavel,0,0,3,3,novembro,0,30,0.0,-0.4874041498815447,saudavel,True,OCSVM resíduo SP + C + tensão,cv
+F1_SV1_SP1_C1.mat,defeituoso,1,1,1,1,setembro,4,30,0.0,-0.41904333250020276,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F1_SV1_SP1_C3.mat,defeituoso,1,1,1,3,setembro,4,10,0.0,-0.470555070310402,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F1_SV1_SP2_C1.mat,defeituoso,1,1,2,1,setembro,3,30,0.0,-0.9452246954395562,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F1_SV1_SP2_C3.mat,defeituoso,1,1,2,3,setembro,3,10,0.0,-0.8414290354530829,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F1_SV1_SP3_C1.mat,defeituoso,1,1,3,1,setembro,1,30,0.0,-0.7806897545342513,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F1_SV1_SP3_C3.mat,defeituoso,1,1,3,3,setembro,1,10,0.0,-0.4957953195286362,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F1_SV2_SP1_C1.mat,defeituoso,1,2,1,1,setembro,0,30,0.0,-0.6128397073177811,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F1_SV2_SP1_C3.mat,defeituoso,1,2,1,3,setembro,4,10,0.0,-0.43107547198499496,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F1_SV2_SP2_C1.mat,defeituoso,1,2,2,1,setembro,4,30,0.0,-0.42245636495104577,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F1_SV2_SP2_C3.mat,defeituoso,1,2,2,3,setembro,2,10,1.0,2.4550403963138363,defeituoso,True,OCSVM resíduo SP + C + tensão,cv
+F1_SV2_SP3_C1.mat,defeituoso,1,2,3,1,setembro,0,30,0.0,-0.4884782627025177,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F1_SV2_SP3_C3.mat,defeituoso,1,2,3,3,setembro,1,10,1.0,0.47628952468436614,defeituoso,True,OCSVM resíduo SP + C + tensão,cv
+F1_SV3_SP1_C1.mat,defeituoso,1,3,1,1,setembro,1,30,0.0,-0.730921272793164,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F1_SV3_SP1_C3.mat,defeituoso,1,3,1,3,setembro,3,10,0.0,-1.1029137766535309,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F1_SV3_SP2_C1.mat,defeituoso,1,3,2,1,setembro,1,30,0.0,-0.7911994007050258,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F1_SV3_SP2_C3.mat,defeituoso,1,3,2,3,setembro,2,10,1.0,2.0136497206824577,defeituoso,True,OCSVM resíduo SP + C + tensão,cv
+F1_SV3_SP3_C1.mat,defeituoso,1,3,3,1,setembro,0,30,0.0,-0.48897541602146744,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F1_SV3_SP3_C3.mat,defeituoso,1,3,3,3,setembro,3,10,0.0,-0.9839914035075643,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV1_SP1_C1.mat,defeituoso,2,1,1,1,setembro,2,30,0.0,-0.3480333829040174,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV1_SP1_C3.mat,defeituoso,2,1,1,3,setembro,3,10,0.0,-1.0727826286851232,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV1_SP2_C1.mat,defeituoso,2,1,2,1,setembro,3,30,0.0,-0.9788374362938086,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV1_SP2_C3.mat,defeituoso,2,1,2,3,setembro,2,10,0.0,-0.5636707405922756,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV1_SP3_C1.mat,defeituoso,2,1,3,1,setembro,1,30,0.0,-0.7633189122200243,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV1_SP3_C3.mat,defeituoso,2,1,3,3,setembro,4,10,0.0,-0.5850410985806942,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV2_SP1_C1.mat,defeituoso,2,2,1,1,setembro,0,30,0.4666666666666667,-0.09730084915598392,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV2_SP1_C3.mat,defeituoso,2,2,1,3,setembro,0,10,0.0,-0.48572810174767755,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV2_SP2_C1.mat,defeituoso,2,2,2,1,setembro,1,30,0.0,-0.7380381832222258,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV2_SP2_C3.mat,defeituoso,2,2,2,3,setembro,2,10,0.0,-0.40236298930580494,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV2_SP3_C1.mat,defeituoso,2,2,3,1,setembro,3,30,0.0,-0.930673981397836,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV2_SP3_C3.mat,defeituoso,2,2,3,3,setembro,2,10,0.0,-0.4467859954404325,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV3_SP1_C1.mat,defeituoso,2,3,1,1,setembro,3,30,0.0,-0.9341097765391471,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV3_SP1_C3.mat,defeituoso,2,3,1,3,setembro,4,10,0.0,-0.44137114936047306,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV3_SP2_C1.mat,defeituoso,2,3,2,1,setembro,0,30,0.16666666666666666,-0.45687558334680234,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV3_SP2_C3.mat,defeituoso,2,3,2,3,setembro,4,10,0.0,-0.6971375854487167,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV3_SP3_C1.mat,defeituoso,2,3,3,1,setembro,3,30,0.0,-0.9552220827558209,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F2_SV3_SP3_C3.mat,defeituoso,2,3,3,3,setembro,0,10,0.0,-0.5079973522148911,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV1_SP1_C1.mat,defeituoso,3,1,1,1,setembro,3,30,0.0,-1.0017232564905774,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV1_SP1_C3.mat,defeituoso,3,1,1,3,setembro,1,10,0.0,-0.7488226673836342,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV1_SP2_C1.mat,defeituoso,3,1,2,1,setembro,4,30,0.0,-0.42523373546962473,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV1_SP2_C3.mat,defeituoso,3,1,2,3,setembro,3,10,0.0,-1.0676149128286214,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV1_SP3_C1.mat,defeituoso,3,1,3,1,setembro,4,30,0.13333333333333333,-0.42480223078699453,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV1_SP3_C3.mat,defeituoso,3,1,3,3,setembro,2,10,0.0,-0.4909972498381969,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV2_SP1_C1.mat,defeituoso,3,2,1,1,setembro,2,30,0.1,-0.35150019388598164,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV2_SP1_C3.mat,defeituoso,3,2,1,3,setembro,3,10,0.0,-1.0646964448821628,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV2_SP2_C1.mat,defeituoso,3,2,2,1,setembro,1,30,0.0,-0.8307904733068168,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV2_SP2_C3.mat,defeituoso,3,2,2,3,setembro,4,10,0.0,-0.7362393194925891,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV2_SP3_C1.mat,defeituoso,3,2,3,1,setembro,0,30,0.0,-0.48865018728177456,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV2_SP3_C3.mat,defeituoso,3,2,3,3,setembro,0,10,0.0,-0.48759400899141325,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV3_SP1_C1.mat,defeituoso,3,3,1,1,setembro,2,30,0.0,-0.3461535635925532,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV3_SP1_C3.mat,defeituoso,3,3,1,3,setembro,1,10,0.0,-0.7290722745701443,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV3_SP2_C1.mat,defeituoso,3,3,2,1,setembro,3,30,0.0,-0.9716062689117635,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV3_SP2_C3.mat,defeituoso,3,3,2,3,setembro,0,10,0.0,-0.49098606969584146,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV3_SP3_C1.mat,defeituoso,3,3,3,1,setembro,3,30,0.0,-0.9476636504518221,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F3_SV3_SP3_C3.mat,defeituoso,3,3,3,3,setembro,2,10,0.0,-0.48072259417589214,saudavel,False,OCSVM resíduo SP + C + tensão,cv
+F0_SV0_SP1_C1_R1.mat,saudavel,0,0,1,1,setembro,4,30,0.0,-0.4750139917644671,saudavel,True,OCSVM resíduo SP + C + tensão,nov_set
+F0_SV0_SP1_C3_R1.mat,saudavel,0,0,1,3,setembro,2,10,0.0,-0.4814385009809361,saudavel,True,OCSVM resíduo SP + C + tensão,nov_set
+F0_SV0_SP2_C1_R1.mat,saudavel,0,0,2,1,setembro,1,30,0.0,-0.48516673020831114,saudavel,True,OCSVM resíduo SP + C + tensão,nov_set
+F0_SV0_SP2_C3_R1.mat,saudavel,0,0,2,3,setembro,0,10,0.0,-0.5421204830771316,saudavel,True,OCSVM resíduo SP + C + tensão,nov_set
+F0_SV0_SP3_C1_R1.mat,saudavel,0,0,3,1,setembro,2,30,0.0,-0.5277383876811099,saudavel,True,OCSVM resíduo SP + C + tensão,nov_set
+F0_SV0_SP3_C3_R1.mat,saudavel,0,0,3,3,setembro,2,10,0.0,-0.7651369629951263,saudavel,True,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV1_SP1_C1.mat,defeituoso,1,1,1,1,setembro,4,30,0.0,-0.4732119925304725,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV1_SP1_C3.mat,defeituoso,1,1,1,3,setembro,4,10,0.0,-0.47798607661635417,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV1_SP2_C1.mat,defeituoso,1,1,2,1,setembro,3,30,0.0,-0.48632174087486923,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV1_SP2_C3.mat,defeituoso,1,1,2,3,setembro,3,10,0.2,-0.32392301297148896,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV1_SP3_C1.mat,defeituoso,1,1,3,1,setembro,1,30,0.0,-0.5314180978571916,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV1_SP3_C3.mat,defeituoso,1,1,3,3,setembro,1,10,0.0,-0.46898543798714076,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV2_SP1_C1.mat,defeituoso,1,2,1,1,setembro,0,30,0.0,-0.47318106430478,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV2_SP1_C3.mat,defeituoso,1,2,1,3,setembro,4,10,0.0,-0.3885658004071457,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV2_SP2_C1.mat,defeituoso,1,2,2,1,setembro,4,30,0.0,-0.5181793352532669,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV2_SP2_C3.mat,defeituoso,1,2,2,3,setembro,2,10,1.0,1.2189157469345806,defeituoso,True,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV2_SP3_C1.mat,defeituoso,1,2,3,1,setembro,0,30,0.0,-0.5603863319037066,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV2_SP3_C3.mat,defeituoso,1,2,3,3,setembro,1,10,1.0,0.7416393420118603,defeituoso,True,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV3_SP1_C1.mat,defeituoso,1,3,1,1,setembro,1,30,0.0,-0.4731309065834992,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV3_SP1_C3.mat,defeituoso,1,3,1,3,setembro,3,10,0.0,-0.46440048338927964,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV3_SP2_C1.mat,defeituoso,1,3,2,1,setembro,1,30,0.0,-0.5365715245818681,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV3_SP2_C3.mat,defeituoso,1,3,2,3,setembro,2,10,1.0,0.922752007966277,defeituoso,True,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV3_SP3_C1.mat,defeituoso,1,3,3,1,setembro,0,30,0.0,-0.6717376230729348,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F1_SV3_SP3_C3.mat,defeituoso,1,3,3,3,setembro,3,10,0.0,-0.55200497704047,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV1_SP1_C1.mat,defeituoso,2,1,1,1,setembro,2,30,0.0,-0.47315248186542913,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV1_SP1_C3.mat,defeituoso,2,1,1,3,setembro,3,10,0.0,-0.4824844235335797,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV1_SP2_C1.mat,defeituoso,2,1,2,1,setembro,3,30,0.0,-0.4859271186331009,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV1_SP2_C3.mat,defeituoso,2,1,2,3,setembro,2,10,0.0,-0.5178905451598601,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV1_SP3_C1.mat,defeituoso,2,1,3,1,setembro,1,30,0.0,-0.4957289149334039,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV1_SP3_C3.mat,defeituoso,2,1,3,3,setembro,4,10,0.0,-0.7449809313360323,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV2_SP1_C1.mat,defeituoso,2,2,1,1,setembro,0,30,0.0,-0.4731633111905498,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV2_SP1_C3.mat,defeituoso,2,2,1,3,setembro,0,10,0.0,-0.4797243971250946,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV2_SP2_C1.mat,defeituoso,2,2,2,1,setembro,1,30,0.0,-0.47579422133979854,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV2_SP2_C3.mat,defeituoso,2,2,2,3,setembro,2,10,0.0,-0.5575212180680742,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV2_SP3_C1.mat,defeituoso,2,2,3,1,setembro,3,30,0.0,-0.49450634616799394,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV2_SP3_C3.mat,defeituoso,2,2,3,3,setembro,2,10,0.0,-0.668235534175933,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV3_SP1_C1.mat,defeituoso,2,3,1,1,setembro,3,30,0.0,-0.47317211925448843,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV3_SP1_C3.mat,defeituoso,2,3,1,3,setembro,4,10,0.0,-0.48096744472726605,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV3_SP2_C1.mat,defeituoso,2,3,2,1,setembro,0,30,0.0,-0.4865132039771871,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV3_SP2_C3.mat,defeituoso,2,3,2,3,setembro,4,10,0.0,-0.570462079289805,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV3_SP3_C1.mat,defeituoso,2,3,3,1,setembro,3,30,0.0,-0.5205707311763026,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F2_SV3_SP3_C3.mat,defeituoso,2,3,3,3,setembro,0,10,0.0,-0.7488740013523443,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV1_SP1_C1.mat,defeituoso,3,1,1,1,setembro,3,30,0.0,-0.4749374797372321,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV1_SP1_C3.mat,defeituoso,3,1,1,3,setembro,1,10,0.0,-0.47967959449599085,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV1_SP2_C1.mat,defeituoso,3,1,2,1,setembro,4,30,0.0,-0.5049108083222169,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV1_SP2_C3.mat,defeituoso,3,1,2,3,setembro,3,10,0.0,-0.5460467205402364,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV1_SP3_C1.mat,defeituoso,3,1,3,1,setembro,4,30,0.03333333333333333,-0.5180057302370904,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV1_SP3_C3.mat,defeituoso,3,1,3,3,setembro,2,10,0.0,-0.7666898536346585,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV2_SP1_C1.mat,defeituoso,3,2,1,1,setembro,2,30,0.03333333333333333,-0.48876482417259615,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV2_SP1_C3.mat,defeituoso,3,2,1,3,setembro,3,10,0.0,-0.48173207565890186,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV2_SP2_C1.mat,defeituoso,3,2,2,1,setembro,1,30,0.0,-0.5237315865494208,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV2_SP2_C3.mat,defeituoso,3,2,2,3,setembro,4,10,0.0,-0.3248835634964089,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV2_SP3_C1.mat,defeituoso,3,2,3,1,setembro,0,30,0.03333333333333333,-0.5088959514197562,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV2_SP3_C3.mat,defeituoso,3,2,3,3,setembro,0,10,0.0,-0.7558155875276955,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV3_SP1_C1.mat,defeituoso,3,3,1,1,setembro,2,30,0.0,-0.4734208979760983,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV3_SP1_C3.mat,defeituoso,3,3,1,3,setembro,1,10,0.0,-0.4789221447046139,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV3_SP2_C1.mat,defeituoso,3,3,2,1,setembro,3,30,0.0,-0.5100110028233416,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV3_SP2_C3.mat,defeituoso,3,3,2,3,setembro,0,10,0.0,-0.5161779598945286,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV3_SP3_C1.mat,defeituoso,3,3,3,1,setembro,3,30,0.03333333333333333,-0.5144071777631514,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F3_SV3_SP3_C3.mat,defeituoso,3,3,3,3,setembro,2,10,0.0,-0.750505263714464,saudavel,False,OCSVM resíduo SP + C + tensão,nov_set
+F0_SV0_SP1_C1_R2.mat,saudavel,0,0,1,1,novembro,1,30,0.06666666666666667,-0.5917858334149386,saudavel,True,OCSVM resíduo SP + C + tensão,set_nov
+F0_SV0_SP1_C1_R3.mat,saudavel,0,0,1,1,novembro,0,30,0.0,-0.6031893080289785,saudavel,True,OCSVM resíduo SP + C + tensão,set_nov
+F0_SV0_SP1_C3_R2.mat,saudavel,0,0,1,3,novembro,0,30,0.13333333333333333,-0.18700161935255943,saudavel,True,OCSVM resíduo SP + C + tensão,set_nov
+F0_SV0_SP1_C3_R3.mat,saudavel,0,0,1,3,novembro,3,30,0.8666666666666667,0.19190353665061166,defeituoso,False,OCSVM resíduo SP + C + tensão,set_nov
+F0_SV0_SP2_C1_R2.mat,saudavel,0,0,2,1,novembro,2,30,0.0,-0.49676958424630646,saudavel,True,OCSVM resíduo SP + C + tensão,set_nov
+F0_SV0_SP2_C1_R3.mat,saudavel,0,0,2,1,novembro,3,30,0.03333333333333333,-0.6535556403893585,saudavel,True,OCSVM resíduo SP + C + tensão,set_nov
+F0_SV0_SP2_C3_R2.mat,saudavel,0,0,2,3,novembro,1,30,0.9333333333333333,0.1670234772260013,defeituoso,False,OCSVM resíduo SP + C + tensão,set_nov
+F0_SV0_SP2_C3_R3.mat,saudavel,0,0,2,3,novembro,4,30,0.7,0.10488052678529303,defeituoso,False,OCSVM resíduo SP + C + tensão,set_nov
+F0_SV0_SP3_C1_R2.mat,saudavel,0,0,3,1,novembro,4,30,0.3333333333333333,-0.03400650092222768,saudavel,True,OCSVM resíduo SP + C + tensão,set_nov
+F0_SV0_SP3_C1_R3.mat,saudavel,0,0,3,1,novembro,1,30,0.8333333333333334,0.08022528372202564,defeituoso,False,OCSVM resíduo SP + C + tensão,set_nov
+F0_SV0_SP3_C3_R2.mat,saudavel,0,0,3,3,novembro,3,30,1.0,0.09720134693193228,defeituoso,False,OCSVM resíduo SP + C + tensão,set_nov
+F0_SV0_SP3_C3_R3.mat,saudavel,0,0,3,3,novembro,0,30,1.0,0.10935505805929358,defeituoso,False,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV1_SP1_C1.mat,defeituoso,1,1,1,1,setembro,4,30,0.7666666666666667,0.0692136007223505,defeituoso,True,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV1_SP1_C3.mat,defeituoso,1,1,1,3,setembro,4,10,1.0,0.18182693252792226,defeituoso,True,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV1_SP2_C1.mat,defeituoso,1,1,2,1,setembro,3,30,0.43333333333333335,-0.034016607662964216,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV1_SP2_C3.mat,defeituoso,1,1,2,3,setembro,3,10,0.0,-0.5330782066671778,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV1_SP3_C1.mat,defeituoso,1,1,3,1,setembro,1,30,0.0,-0.4023677650568245,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV1_SP3_C3.mat,defeituoso,1,1,3,3,setembro,1,10,1.0,0.042562564842576034,defeituoso,True,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV2_SP1_C1.mat,defeituoso,1,2,1,1,setembro,0,30,0.0,-0.46828290051239263,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV2_SP1_C3.mat,defeituoso,1,2,1,3,setembro,4,10,1.0,0.1877650510967166,defeituoso,True,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV2_SP2_C1.mat,defeituoso,1,2,2,1,setembro,4,30,0.0,-0.2908411760671483,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV2_SP2_C3.mat,defeituoso,1,2,2,3,setembro,2,10,0.0,-0.6132526820314497,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV2_SP3_C1.mat,defeituoso,1,2,3,1,setembro,0,30,0.0,-0.5883545625117741,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV2_SP3_C3.mat,defeituoso,1,2,3,3,setembro,1,10,1.0,0.024016885139515498,defeituoso,True,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV3_SP1_C1.mat,defeituoso,1,3,1,1,setembro,1,30,0.0,-0.47488870022612084,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV3_SP1_C3.mat,defeituoso,1,3,1,3,setembro,3,10,1.0,0.17079457992961844,defeituoso,True,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV3_SP2_C1.mat,defeituoso,1,3,2,1,setembro,1,30,0.0,-0.2908411760671483,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV3_SP2_C3.mat,defeituoso,1,3,2,3,setembro,2,10,0.0,-0.36007411301614467,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV3_SP3_C1.mat,defeituoso,1,3,3,1,setembro,0,30,0.0,-0.621325695062919,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F1_SV3_SP3_C3.mat,defeituoso,1,3,3,3,setembro,3,10,1.0,0.12724920806493,defeituoso,True,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV1_SP1_C1.mat,defeituoso,2,1,1,1,setembro,2,30,0.0,-0.47488870022612084,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV1_SP1_C3.mat,defeituoso,2,1,1,3,setembro,3,10,0.2,-0.07519375034295184,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV1_SP2_C1.mat,defeituoso,2,1,2,1,setembro,3,30,0.0,-0.2908411760671483,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV1_SP2_C3.mat,defeituoso,2,1,2,3,setembro,2,10,1.0,0.21842055071158206,defeituoso,True,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV1_SP3_C1.mat,defeituoso,2,1,3,1,setembro,1,30,0.0,-0.4128159030474804,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV1_SP3_C3.mat,defeituoso,2,1,3,3,setembro,4,10,1.0,0.06967816785140446,defeituoso,True,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV2_SP1_C1.mat,defeituoso,2,2,1,1,setembro,0,30,0.0,-0.47488870022612084,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV2_SP1_C3.mat,defeituoso,2,2,1,3,setembro,0,10,0.0,-0.2380128094208248,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV2_SP2_C1.mat,defeituoso,2,2,2,1,setembro,1,30,0.0,-0.2908411760671483,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV2_SP2_C3.mat,defeituoso,2,2,2,3,setembro,2,10,0.9,0.034255573724058186,defeituoso,True,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV2_SP3_C1.mat,defeituoso,2,2,3,1,setembro,3,30,0.0,-0.41619416288131417,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV2_SP3_C3.mat,defeituoso,2,2,3,3,setembro,2,10,0.5,0.0002426190741343648,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV3_SP1_C1.mat,defeituoso,2,3,1,1,setembro,3,30,0.0,-0.47488870022612084,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV3_SP1_C3.mat,defeituoso,2,3,1,3,setembro,4,10,0.0,-0.2643450258630605,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV3_SP2_C1.mat,defeituoso,2,3,2,1,setembro,0,30,0.0,-0.2908411760671483,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV3_SP2_C3.mat,defeituoso,2,3,2,3,setembro,4,10,1.0,0.1056528016564795,defeituoso,True,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV3_SP3_C1.mat,defeituoso,2,3,3,1,setembro,3,30,0.0,-0.560086289216785,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F2_SV3_SP3_C3.mat,defeituoso,2,3,3,3,setembro,0,10,0.2,-0.028414482116074558,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV1_SP1_C1.mat,defeituoso,3,1,1,1,setembro,3,30,0.0,-0.3824109207602877,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV1_SP1_C3.mat,defeituoso,3,1,1,3,setembro,1,10,0.0,-0.4431785686921953,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV1_SP2_C1.mat,defeituoso,3,1,2,1,setembro,4,30,0.0,-0.2875733783755533,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV1_SP2_C3.mat,defeituoso,3,1,2,3,setembro,3,10,0.0,-0.21750392310090705,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV1_SP3_C1.mat,defeituoso,3,1,3,1,setembro,4,30,0.0,-0.33318629444177184,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV1_SP3_C3.mat,defeituoso,3,1,3,3,setembro,2,10,0.0,-0.16697633544099388,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV2_SP1_C1.mat,defeituoso,3,2,1,1,setembro,2,30,0.0,-0.47488870022612084,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV2_SP1_C3.mat,defeituoso,3,2,1,3,setembro,3,10,0.0,-0.47488870022612084,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV2_SP2_C1.mat,defeituoso,3,2,2,1,setembro,1,30,0.0,-0.6352551117630161,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV2_SP2_C3.mat,defeituoso,3,2,2,3,setembro,4,10,0.0,-0.2860044229979388,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV2_SP3_C1.mat,defeituoso,3,2,3,1,setembro,0,30,0.36666666666666664,-0.021321406830492995,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV2_SP3_C3.mat,defeituoso,3,2,3,3,setembro,0,10,0.0,-0.2848797370611714,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV3_SP1_C1.mat,defeituoso,3,3,1,1,setembro,2,30,0.0,-0.4682790619570345,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV3_SP1_C3.mat,defeituoso,3,3,1,3,setembro,1,10,0.0,-0.47488870022612084,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV3_SP2_C1.mat,defeituoso,3,3,2,1,setembro,3,30,0.0,-0.2908411760671483,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV3_SP2_C3.mat,defeituoso,3,3,2,3,setembro,0,10,0.0,-0.2908411760671483,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV3_SP3_C1.mat,defeituoso,3,3,3,1,setembro,3,30,0.0,-0.6101868874793605,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F3_SV3_SP3_C3.mat,defeituoso,3,3,3,3,setembro,2,10,0.0,-0.38060912843318684,saudavel,False,OCSVM resíduo SP + C + tensão,set_nov
+F0_SV0_SP1_C1_R1.mat,saudavel,0,0,1,1,setembro,4,30,0.0,-0.6673013665033363,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP1_C1_R2.mat,saudavel,0,0,1,1,novembro,1,30,0.0,-0.8423894414317221,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP1_C1_R3.mat,saudavel,0,0,1,1,novembro,0,30,0.0,-0.5352339411167126,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP1_C3_R1.mat,saudavel,0,0,1,3,setembro,2,10,0.0,-0.7328507634083867,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP1_C3_R2.mat,saudavel,0,0,1,3,novembro,0,30,0.6,0.3392374357792256,defeituoso,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP1_C3_R3.mat,saudavel,0,0,1,3,novembro,3,30,0.0,-0.5764480350573677,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP2_C1_R1.mat,saudavel,0,0,2,1,setembro,1,30,0.0,-0.8329465796854088,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP2_C1_R2.mat,saudavel,0,0,2,1,novembro,2,30,0.0,-0.7289076146820128,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP2_C1_R3.mat,saudavel,0,0,2,1,novembro,3,30,0.0,-0.6182450181687598,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP2_C3_R1.mat,saudavel,0,0,2,3,setembro,0,10,0.0,-0.5479459681231575,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP2_C3_R2.mat,saudavel,0,0,2,3,novembro,1,30,0.06666666666666667,-0.8632173615976004,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP2_C3_R3.mat,saudavel,0,0,2,3,novembro,4,30,0.0,-0.6225068426256954,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP3_C1_R1.mat,saudavel,0,0,3,1,setembro,2,30,0.03333333333333333,-0.7880339595911368,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP3_C1_R2.mat,saudavel,0,0,3,1,novembro,4,30,0.0,-0.6354604420950345,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP3_C1_R3.mat,saudavel,0,0,3,1,novembro,1,30,0.0,-0.8341000814150736,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP3_C3_R1.mat,saudavel,0,0,3,3,setembro,2,10,0.0,-0.7706167627395932,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP3_C3_R2.mat,saudavel,0,0,3,3,novembro,3,30,0.03333333333333333,-0.5186062074467532,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP3_C3_R3.mat,saudavel,0,0,3,3,novembro,0,30,0.0,-0.5282829956455419,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV1_SP1_C1.mat,defeituoso,1,1,1,1,setembro,4,30,0.03333333333333333,-0.6610264527836849,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV1_SP1_C2.mat,defeituoso,1,1,1,2,setembro,4,30,0.03333333333333333,-0.6723209100484153,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV1_SP1_C3.mat,defeituoso,1,1,1,3,setembro,4,10,0.0,-0.6834948773732794,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV1_SP2_C1.mat,defeituoso,1,1,2,1,setembro,3,30,0.06666666666666667,-0.6918098451600314,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV1_SP2_C2.mat,defeituoso,1,1,2,2,setembro,1,30,0.0,-0.8317856651661577,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV1_SP2_C3.mat,defeituoso,1,1,2,3,setembro,3,10,0.0,-0.7059326092689133,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV1_SP3_C1.mat,defeituoso,1,1,3,1,setembro,1,30,0.03333333333333333,-0.8462821334968371,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV1_SP3_C2.mat,defeituoso,1,1,3,2,setembro,3,30,0.0,-0.5973533601699721,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV1_SP3_C3.mat,defeituoso,1,1,3,3,setembro,1,10,0.0,-0.845745942537012,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV2_SP1_C1.mat,defeituoso,1,2,1,1,setembro,0,30,0.0,-0.5673234711832844,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV2_SP1_C2.mat,defeituoso,1,2,1,2,setembro,2,30,0.0,-0.7620962029658465,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV2_SP1_C3.mat,defeituoso,1,2,1,3,setembro,4,10,0.0,-0.5448519885124048,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV2_SP2_C1.mat,defeituoso,1,2,2,1,setembro,4,30,0.13333333333333333,-0.5047181718774283,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV2_SP2_C2.mat,defeituoso,1,2,2,2,setembro,2,30,0.0,-0.7533821162203842,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV2_SP2_C3.mat,defeituoso,1,2,2,3,setembro,2,10,0.0,-0.5505109676534174,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV2_SP3_C1.mat,defeituoso,1,2,3,1,setembro,0,30,0.2,-0.5031161670739832,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV2_SP3_C2.mat,defeituoso,1,2,3,2,setembro,4,30,0.1,-0.7116937762848625,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV2_SP3_C3.mat,defeituoso,1,2,3,3,setembro,1,10,0.0,-0.8444232706452,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV3_SP1_C1.mat,defeituoso,1,3,1,1,setembro,1,30,0.0,-0.8715812066218105,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV3_SP1_C2.mat,defeituoso,1,3,1,2,setembro,2,30,0.0,-0.5861786795115056,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV3_SP1_C3.mat,defeituoso,1,3,1,3,setembro,3,10,0.0,-0.6224406519479544,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV3_SP2_C1.mat,defeituoso,1,3,2,1,setembro,1,30,0.6333333333333333,0.3213640780981515,defeituoso,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV3_SP2_C2.mat,defeituoso,1,3,2,2,setembro,4,30,0.03333333333333333,-0.6237493199996584,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV3_SP2_C3.mat,defeituoso,1,3,2,3,setembro,2,10,0.0,-0.587692901840946,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV3_SP3_C1.mat,defeituoso,1,3,3,1,setembro,0,30,0.6666666666666666,0.10188795839479159,defeituoso,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV3_SP3_C2.mat,defeituoso,1,3,3,2,setembro,2,30,0.2,-0.5124640597646102,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F1_SV3_SP3_C3.mat,defeituoso,1,3,3,3,setembro,3,10,0.0,-0.6848524973547025,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV1_SP1_C1.mat,defeituoso,2,1,1,1,setembro,2,30,0.0,-0.7686812101102127,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV1_SP1_C2.mat,defeituoso,2,1,1,2,setembro,0,30,0.16666666666666666,-0.26264433278142274,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV1_SP1_C3.mat,defeituoso,2,1,1,3,setembro,3,10,0.0,-0.5926482974070089,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV1_SP2_C1.mat,defeituoso,2,1,2,1,setembro,3,30,0.13333333333333333,-0.19569371910476896,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV1_SP2_C2.mat,defeituoso,2,1,2,2,setembro,0,30,0.13333333333333333,-0.5712689064038217,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV1_SP2_C3.mat,defeituoso,2,1,2,3,setembro,2,10,0.0,-0.7861349653420726,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV1_SP3_C1.mat,defeituoso,2,1,3,1,setembro,1,30,0.03333333333333333,-0.8600552716624967,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV1_SP3_C2.mat,defeituoso,2,1,3,2,setembro,4,30,0.16666666666666666,-0.6660132900384017,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV1_SP3_C3.mat,defeituoso,2,1,3,3,setembro,4,10,0.0,-0.6705864881054415,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV2_SP1_C1.mat,defeituoso,2,2,1,1,setembro,0,30,0.23333333333333334,-0.5657723969136679,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV2_SP1_C2.mat,defeituoso,2,2,1,2,setembro,0,30,0.26666666666666666,-0.3224490277211489,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV2_SP1_C3.mat,defeituoso,2,2,1,3,setembro,0,10,0.0,-0.5287298392567088,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV2_SP2_C1.mat,defeituoso,2,2,2,1,setembro,1,30,0.23333333333333334,-0.30815824483189225,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV2_SP2_C2.mat,defeituoso,2,2,2,2,setembro,1,30,0.5,0.0392652761528709,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV2_SP2_C3.mat,defeituoso,2,2,2,3,setembro,2,10,0.0,-0.7384262416401852,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV2_SP3_C1.mat,defeituoso,2,2,3,1,setembro,3,30,0.3333333333333333,-0.33687390003155926,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV2_SP3_C2.mat,defeituoso,2,2,3,2,setembro,3,30,0.26666666666666666,-0.36207191130460714,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV2_SP3_C3.mat,defeituoso,2,2,3,3,setembro,2,10,0.0,-0.7801452980590162,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV3_SP1_C1.mat,defeituoso,2,3,1,1,setembro,3,30,0.0,-0.6053954019981882,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV3_SP1_C2.mat,defeituoso,2,3,1,2,setembro,3,30,0.06666666666666667,-0.4984471804252335,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV3_SP1_C3.mat,defeituoso,2,3,1,3,setembro,4,10,0.0,-0.6687143370052757,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV3_SP2_C1.mat,defeituoso,2,3,2,1,setembro,0,30,0.13333333333333333,-0.4274564196516082,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV3_SP2_C2.mat,defeituoso,2,3,2,2,setembro,0,30,0.6,0.022329388497854374,defeituoso,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV3_SP2_C3.mat,defeituoso,2,3,2,3,setembro,4,10,0.0,-0.7000202388364425,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV3_SP3_C1.mat,defeituoso,2,3,3,1,setembro,3,30,0.16666666666666666,-0.5883703555265263,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV3_SP3_C2.mat,defeituoso,2,3,3,2,setembro,1,30,0.13333333333333333,-0.67474340209028,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F2_SV3_SP3_C3.mat,defeituoso,2,3,3,3,setembro,0,10,0.0,-0.529120342226935,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV1_SP1_C1.mat,defeituoso,3,1,1,1,setembro,3,30,0.0,-0.5981064067597082,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV1_SP1_C2.mat,defeituoso,3,1,1,2,setembro,1,30,0.0,-0.6987601168164752,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV1_SP1_C3.mat,defeituoso,3,1,1,3,setembro,1,10,0.0,-0.8579039831349355,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV1_SP2_C1.mat,defeituoso,3,1,2,1,setembro,4,30,0.03333333333333333,-0.6277126449936019,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV1_SP2_C2.mat,defeituoso,3,1,2,2,setembro,0,30,0.4,-0.004656260597130313,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV1_SP2_C3.mat,defeituoso,3,1,2,3,setembro,3,10,0.0,-0.705584485492901,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV1_SP3_C1.mat,defeituoso,3,1,3,1,setembro,4,30,0.03333333333333333,-0.6813801265791875,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV1_SP3_C2.mat,defeituoso,3,1,3,2,setembro,2,30,0.5,0.13462443883134312,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV1_SP3_C3.mat,defeituoso,3,1,3,3,setembro,2,10,0.0,-0.9679530919135861,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV2_SP1_C1.mat,defeituoso,3,2,1,1,setembro,2,30,0.4,-0.3648249219086481,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV2_SP1_C2.mat,defeituoso,3,2,1,2,setembro,1,30,0.0,-0.8527355316433367,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV2_SP1_C3.mat,defeituoso,3,2,1,3,setembro,3,10,0.0,-0.612545252447859,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV2_SP2_C1.mat,defeituoso,3,2,2,1,setembro,1,30,0.0,-0.8456017477064921,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV2_SP2_C2.mat,defeituoso,3,2,2,2,setembro,0,30,0.7666666666666667,0.45101982292193377,defeituoso,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV2_SP2_C3.mat,defeituoso,3,2,2,3,setembro,4,10,0.0,-0.5937133128324517,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV2_SP3_C1.mat,defeituoso,3,2,3,1,setembro,0,30,0.13333333333333333,-0.5321577336424768,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV2_SP3_C2.mat,defeituoso,3,2,3,2,setembro,4,30,0.4666666666666667,-0.06418990220155307,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV2_SP3_C3.mat,defeituoso,3,2,3,3,setembro,0,10,0.0,-0.5602703422100133,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV3_SP1_C1.mat,defeituoso,3,3,1,1,setembro,2,30,0.0,-0.7631104898613352,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV3_SP1_C2.mat,defeituoso,3,3,1,2,setembro,4,30,0.13333333333333333,-0.392817685412465,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV3_SP1_C3.mat,defeituoso,3,3,1,3,setembro,1,10,0.0,-0.8602080136496024,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV3_SP2_C1.mat,defeituoso,3,3,2,1,setembro,3,30,0.23333333333333334,-0.6101126355163009,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV3_SP2_C2.mat,defeituoso,3,3,2,2,setembro,1,30,0.7666666666666667,1.955011226008566,defeituoso,True,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV3_SP2_C3.mat,defeituoso,3,3,2,3,setembro,0,10,0.0,-0.605352242047986,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV3_SP3_C1.mat,defeituoso,3,3,3,1,setembro,3,30,0.13333333333333333,-0.5824921027282879,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV3_SP3_C2.mat,defeituoso,3,3,3,2,setembro,2,30,0.23333333333333334,-0.6438538031666634,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F3_SV3_SP3_C3.mat,defeituoso,3,3,3,3,setembro,2,10,0.0,-0.9536241699129144,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),cv
+F0_SV0_SP1_C1_R1.mat,saudavel,0,0,1,1,setembro,4,30,0.0,-0.8034756806263319,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F0_SV0_SP1_C3_R1.mat,saudavel,0,0,1,3,setembro,2,10,0.0,-0.8090989064257377,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F0_SV0_SP2_C1_R1.mat,saudavel,0,0,2,1,setembro,1,30,0.0,-0.7549664599994774,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F0_SV0_SP2_C3_R1.mat,saudavel,0,0,2,3,setembro,0,10,0.0,-0.753037539893193,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F0_SV0_SP3_C1_R1.mat,saudavel,0,0,3,1,setembro,2,30,0.0,-0.7564974579428736,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F0_SV0_SP3_C3_R1.mat,saudavel,0,0,3,3,setembro,2,10,0.0,-0.750382172530224,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV1_SP1_C1.mat,defeituoso,1,1,1,1,setembro,4,30,0.0,-0.7987272362848543,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV1_SP1_C2.mat,defeituoso,1,1,1,2,setembro,4,30,0.0,-0.8109160276206,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV1_SP1_C3.mat,defeituoso,1,1,1,3,setembro,4,10,0.0,-0.8177597193359887,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV1_SP2_C1.mat,defeituoso,1,1,2,1,setembro,3,30,0.1,-0.7591886063508282,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV1_SP2_C2.mat,defeituoso,1,1,2,2,setembro,1,30,0.0,-0.7446516054709442,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV1_SP2_C3.mat,defeituoso,1,1,2,3,setembro,3,10,0.0,-0.7754941591989521,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV1_SP3_C1.mat,defeituoso,1,1,3,1,setembro,1,30,0.16666666666666666,-0.7479147005157882,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV1_SP3_C2.mat,defeituoso,1,1,3,2,setembro,3,30,0.0,-0.7496622985873647,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV1_SP3_C3.mat,defeituoso,1,1,3,3,setembro,1,10,0.0,-0.8194753314987229,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV2_SP1_C1.mat,defeituoso,1,2,1,1,setembro,0,30,0.0,-0.7087246844740214,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV2_SP1_C2.mat,defeituoso,1,2,1,2,setembro,2,30,0.0,-0.5962552557809442,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV2_SP1_C3.mat,defeituoso,1,2,1,3,setembro,4,10,0.0,-0.72246157960307,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV2_SP2_C1.mat,defeituoso,1,2,2,1,setembro,4,30,0.3,-0.32908162306606714,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV2_SP2_C2.mat,defeituoso,1,2,2,2,setembro,2,30,0.0,-0.755502141893595,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV2_SP2_C3.mat,defeituoso,1,2,2,3,setembro,2,10,0.2,-0.19611803950930984,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV2_SP3_C1.mat,defeituoso,1,2,3,1,setembro,0,30,0.23333333333333334,-0.38064502254773513,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV2_SP3_C2.mat,defeituoso,1,2,3,2,setembro,4,30,0.13333333333333333,-0.7713423283882179,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV2_SP3_C3.mat,defeituoso,1,2,3,3,setembro,1,10,0.0,-0.5977285224151281,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV3_SP1_C1.mat,defeituoso,1,3,1,1,setembro,1,30,0.0,-0.6348626121242718,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV3_SP1_C2.mat,defeituoso,1,3,1,2,setembro,2,30,0.03333333333333333,-0.32866189457680495,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV3_SP1_C3.mat,defeituoso,1,3,1,3,setembro,3,10,0.0,-0.7856830951783911,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV3_SP2_C1.mat,defeituoso,1,3,2,1,setembro,1,30,0.7666666666666667,0.3921914819803378,defeituoso,True,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV3_SP2_C2.mat,defeituoso,1,3,2,2,setembro,4,30,0.16666666666666666,-0.5917230142485306,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV3_SP2_C3.mat,defeituoso,1,3,2,3,setembro,2,10,0.0,-0.2687276667845495,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV3_SP3_C1.mat,defeituoso,1,3,3,1,setembro,0,30,0.8,0.5110406899097315,defeituoso,True,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV3_SP3_C2.mat,defeituoso,1,3,3,2,setembro,2,30,0.06666666666666667,-0.6484202387831723,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F1_SV3_SP3_C3.mat,defeituoso,1,3,3,3,setembro,3,10,0.0,-0.8230683537708428,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV1_SP1_C1.mat,defeituoso,2,1,1,1,setembro,2,30,0.0,-0.6505859542322221,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV1_SP1_C2.mat,defeituoso,2,1,1,2,setembro,0,30,0.13333333333333333,-0.32004145556858665,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV1_SP1_C3.mat,defeituoso,2,1,1,3,setembro,3,10,0.0,-0.8183256371122609,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV1_SP2_C1.mat,defeituoso,2,1,2,1,setembro,3,30,0.6,0.06345715517732398,defeituoso,True,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV1_SP2_C2.mat,defeituoso,2,1,2,2,setembro,0,30,0.16666666666666666,-0.5954974561717568,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV1_SP2_C3.mat,defeituoso,2,1,2,3,setembro,2,10,0.0,-0.7876760170215076,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV1_SP3_C1.mat,defeituoso,2,1,3,1,setembro,1,30,0.06666666666666667,-0.7856970714161338,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV1_SP3_C2.mat,defeituoso,2,1,3,2,setembro,4,30,0.2,-0.6197003952181193,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV1_SP3_C3.mat,defeituoso,2,1,3,3,setembro,4,10,0.0,-0.7687756846884293,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV2_SP1_C1.mat,defeituoso,2,2,1,1,setembro,0,30,0.06666666666666667,-0.5545019151981405,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV2_SP1_C2.mat,defeituoso,2,2,1,2,setembro,0,30,0.0,-0.35615827293603064,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV2_SP1_C3.mat,defeituoso,2,2,1,3,setembro,0,10,0.0,-0.8166505633897505,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV2_SP2_C1.mat,defeituoso,2,2,2,1,setembro,1,30,0.3,-0.21040145052742076,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV2_SP2_C2.mat,defeituoso,2,2,2,2,setembro,1,30,0.5333333333333333,0.12512461425100008,defeituoso,True,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV2_SP2_C3.mat,defeituoso,2,2,2,3,setembro,2,10,0.0,-0.7443452854550556,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV2_SP3_C1.mat,defeituoso,2,2,3,1,setembro,3,30,0.2,-0.40402044485811883,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV2_SP3_C2.mat,defeituoso,2,2,3,2,setembro,3,30,0.2,-0.42686154303048474,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV2_SP3_C3.mat,defeituoso,2,2,3,3,setembro,2,10,0.0,-0.7528606857601581,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV3_SP1_C1.mat,defeituoso,2,3,1,1,setembro,3,30,0.0,-0.5130324597857436,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV3_SP1_C2.mat,defeituoso,2,3,1,2,setembro,3,30,0.06666666666666667,-0.3532985710961274,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV3_SP1_C3.mat,defeituoso,2,3,1,3,setembro,4,10,0.0,-0.8053821169573019,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV3_SP2_C1.mat,defeituoso,2,3,2,1,setembro,0,30,0.16666666666666666,-0.3492918326284853,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV3_SP2_C2.mat,defeituoso,2,3,2,2,setembro,0,30,0.7333333333333333,0.30285883182013773,defeituoso,True,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV3_SP2_C3.mat,defeituoso,2,3,2,3,setembro,4,10,0.0,-0.7877757431758239,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV3_SP3_C1.mat,defeituoso,2,3,3,1,setembro,3,30,0.13333333333333333,-0.7377022371329094,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV3_SP3_C2.mat,defeituoso,2,3,3,2,setembro,1,30,0.43333333333333335,-0.19979407750149147,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F2_SV3_SP3_C3.mat,defeituoso,2,3,3,3,setembro,0,10,0.0,-0.7893290450912818,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV1_SP1_C1.mat,defeituoso,3,1,1,1,setembro,3,30,0.03333333333333333,-0.5527780736847157,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV1_SP1_C2.mat,defeituoso,3,1,1,2,setembro,1,30,0.06666666666666667,-0.1406305663945404,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV1_SP1_C3.mat,defeituoso,3,1,1,3,setembro,1,10,0.0,-0.8088883047425803,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV1_SP2_C1.mat,defeituoso,3,1,2,1,setembro,4,30,0.06666666666666667,-0.6007162015552507,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV1_SP2_C2.mat,defeituoso,3,1,2,2,setembro,0,30,0.6666666666666666,0.2666060274192761,defeituoso,True,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV1_SP2_C3.mat,defeituoso,3,1,2,3,setembro,3,10,0.0,-0.7749801499072579,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV1_SP3_C1.mat,defeituoso,3,1,3,1,setembro,4,30,0.03333333333333333,-0.7691763639050393,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV1_SP3_C2.mat,defeituoso,3,1,3,2,setembro,2,30,0.26666666666666666,-0.3212911592204699,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV1_SP3_C3.mat,defeituoso,3,1,3,3,setembro,2,10,0.0,-0.8221312791585711,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV2_SP1_C1.mat,defeituoso,3,2,1,1,setembro,2,30,0.4666666666666667,-0.1244970099859013,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV2_SP1_C2.mat,defeituoso,3,2,1,2,setembro,1,30,0.06666666666666667,-0.5517268162665452,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV2_SP1_C3.mat,defeituoso,3,2,1,3,setembro,3,10,0.0,-0.8012303701322732,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV2_SP2_C1.mat,defeituoso,3,2,2,1,setembro,1,30,0.0,-0.7820297397473035,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV2_SP2_C2.mat,defeituoso,3,2,2,2,setembro,0,30,0.7666666666666667,0.8436819824015425,defeituoso,True,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV2_SP2_C3.mat,defeituoso,3,2,2,3,setembro,4,10,0.0,-0.5240000891064933,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV2_SP3_C1.mat,defeituoso,3,2,3,1,setembro,0,30,0.2,-0.7470219950209884,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV2_SP3_C2.mat,defeituoso,3,2,3,2,setembro,4,30,0.5,0.04328946149523749,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV2_SP3_C3.mat,defeituoso,3,2,3,3,setembro,0,10,0.0,-0.8181649566265168,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV3_SP1_C1.mat,defeituoso,3,3,1,1,setembro,2,30,0.0,-0.6993432186051434,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV3_SP1_C2.mat,defeituoso,3,3,1,2,setembro,4,30,0.1,-0.6336998272331147,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV3_SP1_C3.mat,defeituoso,3,3,1,3,setembro,1,10,0.0,-0.8076404446210654,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV3_SP2_C1.mat,defeituoso,3,3,2,1,setembro,3,30,0.23333333333333334,-0.6368827169749027,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV3_SP2_C2.mat,defeituoso,3,3,2,2,setembro,1,30,0.7666666666666667,1.9205943663302385,defeituoso,True,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV3_SP2_C3.mat,defeituoso,3,3,2,3,setembro,0,10,0.0,-0.6641062568346117,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV3_SP3_C1.mat,defeituoso,3,3,3,1,setembro,3,30,0.13333333333333333,-0.7492354878900644,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV3_SP3_C2.mat,defeituoso,3,3,3,2,setembro,2,30,0.13333333333333333,-0.7071918230817005,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F3_SV3_SP3_C3.mat,defeituoso,3,3,3,3,setembro,2,10,0.0,-0.8150939366531922,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),nov_set
+F0_SV0_SP1_C1_R2.mat,saudavel,0,0,1,1,novembro,1,30,0.0,-1.091411992914113,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F0_SV0_SP1_C1_R3.mat,saudavel,0,0,1,1,novembro,0,30,0.0,-1.0905328847625089,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F0_SV0_SP1_C3_R2.mat,saudavel,0,0,1,3,novembro,0,30,0.0,-9.261478983724203e-08,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F0_SV0_SP1_C3_R3.mat,saudavel,0,0,1,3,novembro,3,30,0.0,-1.0944883179865852,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F0_SV0_SP2_C1_R2.mat,saudavel,0,0,2,1,novembro,2,30,0.0,-0.05130459125825437,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F0_SV0_SP2_C1_R3.mat,saudavel,0,0,2,1,novembro,3,30,0.0,-1.0053261317780449,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F0_SV0_SP2_C3_R2.mat,saudavel,0,0,2,3,novembro,1,30,0.0,-4.4719780767144e-05,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F0_SV0_SP2_C3_R3.mat,saudavel,0,0,2,3,novembro,4,30,0.0,-0.06364321953347374,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F0_SV0_SP3_C1_R2.mat,saudavel,0,0,3,1,novembro,4,30,0.0,-1.0772655501392954,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F0_SV0_SP3_C1_R3.mat,saudavel,0,0,3,1,novembro,1,30,0.0,-1.0904566402414555,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F0_SV0_SP3_C3_R2.mat,saudavel,0,0,3,3,novembro,3,30,0.0,-0.6786029883485005,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F0_SV0_SP3_C3_R3.mat,saudavel,0,0,3,3,novembro,0,30,0.0,-0.97935806241171,saudavel,True,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV1_SP1_C1.mat,defeituoso,1,1,1,1,setembro,4,30,0.0,-1.091809720180998,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV1_SP1_C2.mat,defeituoso,1,1,1,2,setembro,4,30,0.0,-1.0930257110837336,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV1_SP1_C3.mat,defeituoso,1,1,1,3,setembro,4,10,0.0,-1.092414562709045,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV1_SP2_C1.mat,defeituoso,1,1,2,1,setembro,3,30,0.0,-1.0921380940964414,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV1_SP2_C2.mat,defeituoso,1,1,2,2,setembro,1,30,0.0,-1.0908515543090564,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV1_SP2_C3.mat,defeituoso,1,1,2,3,setembro,3,10,0.0,-1.094415112605124,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV1_SP3_C1.mat,defeituoso,1,1,3,1,setembro,1,30,0.0,-1.095330570526813,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV1_SP3_C2.mat,defeituoso,1,1,3,2,setembro,3,30,0.0,-1.1023363104960728,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV1_SP3_C3.mat,defeituoso,1,1,3,3,setembro,1,10,0.0,-1.100589451523602,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV2_SP1_C1.mat,defeituoso,1,2,1,1,setembro,0,30,0.0,-1.0958397321222946,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV2_SP1_C2.mat,defeituoso,1,2,1,2,setembro,2,30,0.0,-1.025263607009072,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV2_SP1_C3.mat,defeituoso,1,2,1,3,setembro,4,10,0.0,-1.1591601920538679,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV2_SP2_C1.mat,defeituoso,1,2,2,1,setembro,4,30,0.0,-0.8798411102748412,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV2_SP2_C2.mat,defeituoso,1,2,2,2,setembro,2,30,0.0,-1.102763684097671,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV2_SP2_C3.mat,defeituoso,1,2,2,3,setembro,2,10,0.0,-0.7235734716934853,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV2_SP3_C1.mat,defeituoso,1,2,3,1,setembro,0,30,0.0,-1.1024288529120763,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV2_SP3_C2.mat,defeituoso,1,2,3,2,setembro,4,30,0.0,-1.0968346622351333,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV2_SP3_C3.mat,defeituoso,1,2,3,3,setembro,1,10,0.0,-1.0952225858842826,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV3_SP1_C1.mat,defeituoso,1,3,1,1,setembro,1,30,0.0,-1.1137055984338766,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV3_SP1_C2.mat,defeituoso,1,3,1,2,setembro,2,30,0.0,-0.31334887112282517,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV3_SP1_C3.mat,defeituoso,1,3,1,3,setembro,3,10,0.0,-1.1000784732434945,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV3_SP2_C1.mat,defeituoso,1,3,2,1,setembro,1,30,0.0,-0.19294058944186587,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV3_SP2_C2.mat,defeituoso,1,3,2,2,setembro,4,30,0.0,-1.1066294679552935,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV3_SP2_C3.mat,defeituoso,1,3,2,3,setembro,2,10,0.0,-0.806015595200735,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV3_SP3_C1.mat,defeituoso,1,3,3,1,setembro,0,30,0.0,-1.1147300935675142,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV3_SP3_C2.mat,defeituoso,1,3,3,2,setembro,2,30,0.0,-1.0989907693365317,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F1_SV3_SP3_C3.mat,defeituoso,1,3,3,3,setembro,3,10,0.0,-1.0959695018901072,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV1_SP1_C1.mat,defeituoso,2,1,1,1,setembro,2,30,0.0,-1.0984871108796959,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV1_SP1_C2.mat,defeituoso,2,1,1,2,setembro,0,30,0.0,-0.29697193507016273,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV1_SP1_C3.mat,defeituoso,2,1,1,3,setembro,3,10,0.0,-1.0928185446840293,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV1_SP2_C1.mat,defeituoso,2,1,2,1,setembro,3,30,0.0,-0.4323677890305312,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV1_SP2_C2.mat,defeituoso,2,1,2,2,setembro,0,30,0.0,-1.0997917031295064,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV1_SP2_C3.mat,defeituoso,2,1,2,3,setembro,2,10,0.0,-1.091032636184507,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV1_SP3_C1.mat,defeituoso,2,1,3,1,setembro,1,30,0.0,-1.0936981654698077,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV1_SP3_C2.mat,defeituoso,2,1,3,2,setembro,4,30,0.0,-1.0943580626552945,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV1_SP3_C3.mat,defeituoso,2,1,3,3,setembro,4,10,0.0,-1.1165810265676999,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV2_SP1_C1.mat,defeituoso,2,2,1,1,setembro,0,30,0.0,-0.924023889510914,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV2_SP1_C2.mat,defeituoso,2,2,1,2,setembro,0,30,0.0,-0.38029473113368323,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV2_SP1_C3.mat,defeituoso,2,2,1,3,setembro,0,10,0.0,-1.0929919789051978,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV2_SP2_C1.mat,defeituoso,2,2,2,1,setembro,1,30,0.0,-0.7343700927889832,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV2_SP2_C2.mat,defeituoso,2,2,2,2,setembro,1,30,0.0,-0.38098943077672154,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV2_SP2_C3.mat,defeituoso,2,2,2,3,setembro,2,10,0.0,-1.1306428954294572,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV2_SP3_C1.mat,defeituoso,2,2,3,1,setembro,3,30,0.0,-1.1028526268012773,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV2_SP3_C2.mat,defeituoso,2,2,3,2,setembro,3,30,0.0,-1.1071538876148859,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV2_SP3_C3.mat,defeituoso,2,2,3,3,setembro,2,10,0.0,-1.1134396860099853,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV3_SP1_C1.mat,defeituoso,2,3,1,1,setembro,3,30,0.0,-0.8000734064465884,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV3_SP1_C2.mat,defeituoso,2,3,1,2,setembro,3,30,0.0,-0.36372271633513664,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV3_SP1_C3.mat,defeituoso,2,3,1,3,setembro,4,10,0.0,-1.0927768524009334,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV3_SP2_C1.mat,defeituoso,2,3,2,1,setembro,0,30,0.0,-0.9025394824484622,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV3_SP2_C2.mat,defeituoso,2,3,2,2,setembro,0,30,0.0,-0.2444489209723667,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV3_SP2_C3.mat,defeituoso,2,3,2,3,setembro,4,10,0.0,-1.092311324106186,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV3_SP3_C1.mat,defeituoso,2,3,3,1,setembro,3,30,0.0,-1.102925394035871,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV3_SP3_C2.mat,defeituoso,2,3,3,2,setembro,1,30,0.0,-1.1058514350319717,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F2_SV3_SP3_C3.mat,defeituoso,2,3,3,3,setembro,0,10,0.0,-1.112295807194208,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV1_SP1_C1.mat,defeituoso,3,1,1,1,setembro,3,30,0.0,-0.9190541490472441,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV1_SP1_C2.mat,defeituoso,3,1,1,2,setembro,1,30,0.0,-0.0826984931812833,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV1_SP1_C3.mat,defeituoso,3,1,1,3,setembro,1,10,0.0,-1.0918196910846847,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV1_SP2_C1.mat,defeituoso,3,1,2,1,setembro,4,30,0.0,-1.0907297744879976,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV1_SP2_C2.mat,defeituoso,3,1,2,2,setembro,0,30,0.0,-0.26809931929828434,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV1_SP2_C3.mat,defeituoso,3,1,2,3,setembro,3,10,0.0,-1.0951659214259006,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV1_SP3_C1.mat,defeituoso,3,1,3,1,setembro,4,30,0.0,-1.0911567604627717,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV1_SP3_C2.mat,defeituoso,3,1,3,2,setembro,2,30,0.0,-1.1024959489956405,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV1_SP3_C3.mat,defeituoso,3,1,3,3,setembro,2,10,0.0,-1.0987973332066323,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV2_SP1_C1.mat,defeituoso,3,2,1,1,setembro,2,30,0.0,-0.07269946622390955,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV2_SP1_C2.mat,defeituoso,3,2,1,2,setembro,1,30,0.0,-0.9105377752459918,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV2_SP1_C3.mat,defeituoso,3,2,1,3,setembro,3,10,0.0,-1.0908733783755136,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV2_SP2_C1.mat,defeituoso,3,2,2,1,setembro,1,30,0.0,-1.091827485464255,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV2_SP2_C2.mat,defeituoso,3,2,2,2,setembro,0,30,0.0,-0.047442505364807985,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV2_SP2_C3.mat,defeituoso,3,2,2,3,setembro,4,10,0.0,-1.0834722584550949,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV2_SP3_C1.mat,defeituoso,3,2,3,1,setembro,0,30,0.0,-1.100307047071831,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV2_SP3_C2.mat,defeituoso,3,2,3,2,setembro,4,30,0.0,-1.1027424420419123,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV2_SP3_C3.mat,defeituoso,3,2,3,3,setembro,0,10,0.0,-1.0969609375315579,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV3_SP1_C1.mat,defeituoso,3,3,1,1,setembro,2,30,0.0,-1.0918346989874794,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV3_SP1_C2.mat,defeituoso,3,3,1,2,setembro,4,30,0.0,-1.069492292342456,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV3_SP1_C3.mat,defeituoso,3,3,1,3,setembro,1,10,0.0,-1.0906411329982841,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV3_SP2_C1.mat,defeituoso,3,3,2,1,setembro,3,30,0.0,-1.090193356893971,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV3_SP2_C2.mat,defeituoso,3,3,2,2,setembro,1,30,0.0,-0.00019259849239094962,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV3_SP2_C3.mat,defeituoso,3,3,2,3,setembro,0,10,0.0,-1.1348099616832819,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV3_SP3_C1.mat,defeituoso,3,3,3,1,setembro,3,30,0.0,-1.1023463324796636,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV3_SP3_C2.mat,defeituoso,3,3,3,2,setembro,2,30,0.0,-1.095576864038184,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
+F3_SV3_SP3_C3.mat,defeituoso,3,3,3,3,setembro,2,10,0.0,-1.0963284915193667,saudavel,False,OCSVM resíduo SP + tensão (inclinação 1),set_nov
